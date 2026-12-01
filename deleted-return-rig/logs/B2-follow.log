@@ -1,0 +1,23 @@
+21:27:43 e=51 W: 96 acknowledged deletes, 96 tombstones; following s05
+21:28:27 e=52 W: +44s  s05 serves 52 deleted objects, answers removed for 0, not found for 44; has 0 of 96 tombstones
+21:29:23 e=53 W: +100s  s05 serves 52 deleted objects, answers removed for 0, not found for 44; has 0 of 96 tombstones
+21:30:20 e=53 W: +157s  s05 serves 52 deleted objects, answers removed for 0, not found for 44; has 0 of 96 tombstones
+21:30:55 e=54 W: +191s  s05 serves 52 deleted objects, answers removed for 0, not found for 44; has 0 of 96 tombstones
+21:31:30 e=55 W: +227s  s05 serves 52 deleted objects, answers removed for 0, not found for 44; has 18 of 96 tombstones
+21:32:05 e=55 W: +262s  s05 serves 40 deleted objects, answers removed for 24, not found for 32; has 36 of 96 tombstones
+21:32:53 e=56 W: +310s  s05 serves 32 deleted objects, answers removed for 36, not found for 28; has 24 of 96 tombstones
+21:33:46 e=57 W: +363s  s05 serves 32 deleted objects, answers removed for 24, not found for 40; has 0 of 96 tombstones
+21:34:21 e=57 W: +398s  s05 serves 32 deleted objects, answers removed for 0, not found for 64; has 0 of 96 tombstones
+21:34:56 e=58 W: +433s  s05 serves 32 deleted objects, answers removed for 0, not found for 64; has 0 of 96 tombstones
+21:35:31 e=59 W: +468s  s05 serves 32 deleted objects, answers removed for 0, not found for 64; has 0 of 96 tombstones
+== W-final.objects (21:36:21, epoch 59); columns: s05 s06 s07 s08
+     64 ----
+     32 H---
+== W-final.tombstones (21:37:51, epoch 61); columns: s05 s06 s07 s08
+     96 ----
+== W-settled.objects (21:40:24, epoch 63); columns: s05 s06 s07 s08
+     64 ----
+     32 H---
+21:40:24 e=63 W: what a client sees at the end (HEAD through s06)
+21:40:50 e=64 W: readable through s06: 32 of 96
+21:40:50 e=64 W: done

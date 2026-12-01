@@ -1,0 +1,13 @@
+22:13:09 e=96 s03 online
+  HEAD with TTL 1 on s03 itself: served=7 under-maintenance=0 other=0
+Network status update request successfully sent.
+22:14:16 e=97 s03 in maintenance
+  HEAD with TTL 1 on s03 itself: served=0 under-maintenance=7 other=0
+22:14:18 e=97 restart the node process
+22:14:26 e=97 after restart; node says: Network status: MAINTENANCE Health status: READY
+  HEAD with TTL 1 on s03 itself: served=7 under-maintenance=0 other=0
+22:15:14 e=98 one epoch later
+  HEAD with TTL 1 on s03 itself: served=7 under-maintenance=0 other=0
+Network status update request successfully sent.
+22:16:16 e=99 set online again
+  HEAD with TTL 1 on s03 itself: served=7 under-maintenance=0 other=0

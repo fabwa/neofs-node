@@ -1,0 +1,12 @@
+      6 first=s01 second=s02 delete=acked tombstone_during_maintenance=HHMH
+      5 first=s01 second=s03 delete=acked tombstone_during_maintenance=HHMH
+      3 first=s01 second=s04 delete=acked tombstone_during_maintenance=HHMH
+      3 first=s02 second=s01 delete=acked tombstone_during_maintenance=HHMH
+      4 first=s02 second=s03 delete=acked tombstone_during_maintenance=HHMH
+      6 first=s02 second=s04 delete=acked tombstone_during_maintenance=HHMH
+      3 first=s03 second=s01 delete=REFUSED tombstone_during_maintenance=none
+      3 first=s03 second=s02 delete=acked tombstone_during_maintenance=-HM-
+      4 first=s03 second=s04 delete=REFUSED tombstone_during_maintenance=none
+      7 first=s04 second=s01 delete=acked tombstone_during_maintenance=HHMH
+     10 first=s04 second=s02 delete=acked tombstone_during_maintenance=HHMH
+      5 first=s04 second=s03 delete=acked tombstone_during_maintenance=HHMH

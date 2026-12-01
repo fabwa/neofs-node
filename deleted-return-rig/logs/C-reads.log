@@ -1,0 +1,16 @@
+22:10:12 e=93 before: all nodes online
+  HEAD via s01: ok=7 under-maintenance=0 other=0
+  HEAD via s02: ok=7 under-maintenance=0 other=0
+  HEAD via s04: ok=7 under-maintenance=0 other=0
+Network status update request successfully sent.
+22:11:13 e=94 s03 in maintenance
+  HEAD via s01: ok=3 under-maintenance=4 other=0
+  HEAD via s02: ok=0 under-maintenance=7 other=0
+  HEAD via s04: ok=4 under-maintenance=3 other=0
+22:11:19 e=94 GET of one of them via s02:
+Error: rpc error: read header: status: code = 1027 message = node is under maintenance
+Network status update request successfully sent.
+22:12:15 e=95 s03 online again
+  HEAD via s01: ok=7 under-maintenance=0 other=0
+  HEAD via s02: ok=7 under-maintenance=0 other=0
+  HEAD via s04: ok=7 under-maintenance=0 other=0

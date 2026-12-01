@@ -1,0 +1,19 @@
+22:22:20 e=105 F: put 40 objects via s02
+40
+22:22:31 e=105 F: set shard 2ucASMsrt4yh2Bh4RK9DUD of s01 read-only
+Shard mode update request successfully sent.
+22:22:31 e=105 F: delete all 40 via s02
+acked=40 failed=0
+== F-1.objects (22:23:04, epoch 105); columns: s01 s02 s03 s04
+     32 RRRR
+      8 HRRR
+22:23:04 e=105 F: evacuate the shard
+Error: rpc error: rpc error: code = Internal desc = object was not replicated
+22:23:04 e=105 F: evacuate the shard, ignoring errors
+Error: rpc error: rpc error: code = Internal desc = object was not replicated
+== F-2.objects.after-evacuate (22:23:25, epoch 106); columns: s01 s02 s03 s04
+     32 RRRR
+      8 HRRR
+22:23:25 e=106 F: set the shard read-write again
+Shard mode update request successfully sent.
+22:23:25 e=106 F: done

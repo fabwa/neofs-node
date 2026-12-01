@@ -1,0 +1,44 @@
+21:07:56 e=31 C: put 60 objects via s02 into Ac7rUkthj83NWJvTeYjw5o5grXcf2hfftKKkkJGZe2ko
+59
+== C-0 (21:09:11, epoch 33); columns: s01 s02 s03 s04
+     16 -H-H
+     10 H--H
+      9 HH--
+      9 --HH
+      8 H-H-
+      7 -HH-
+21:09:11 e=33 C: set s03 to maintenance
+Network status update request successfully sent.
+s01 ONLINE s02 ONLINE s03 MAINTENANCE s04 ONLINE s05 ONLINE s06 ONLINE s07 ONLINE s08 ONLINE 
+21:10:07 e=34 C: delete all 60 via s02
+acked=52 failed=7
+== C-1.objects.in-maintenance (21:11:27, epoch 35); columns: s01 s02 s03 s04
+     49 RRMR
+      4 --MH
+      3 H-M-
+      3 -RM-
+== C-1.tombstones.in-maintenance (21:12:21, epoch 36); columns: s01 s02 s03 s04
+     49 HHMH
+      3 -HM-
+21:13:21 e=37 C: set s03 online again
+Network status update request successfully sent.
+== C-2.objects.mid-life (21:14:23, epoch 38); columns: s01 s02 s03 s04
+     52 RRRR
+      4 --HH
+      3 H-H-
+== C-2.tombstones.mid-life (21:15:18, epoch 39); columns: s01 s02 s03 s04
+     52 HHHH
+== C-3.objects.after-expiry (21:18:11, epoch 42); columns: s01 s02 s03 s04
+     52 ----
+      4 --HH
+      3 H-H-
+== C-4.objects.settled (21:21:05, epoch 44); columns: s01 s02 s03 s04
+     52 ----
+      4 --HH
+      3 H-H-
+21:21:05 e=44 C: what a client sees at the end
+  via s01: readable=7 removed=0 notfound=52 error=0
+  via s02: readable=7 removed=0 notfound=52 error=0
+  via s03: readable=7 removed=0 notfound=52 error=0
+  via s04: readable=7 removed=0 notfound=52 error=0
+21:22:04 e=45 C: done

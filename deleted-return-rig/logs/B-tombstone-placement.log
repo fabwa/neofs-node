@@ -1,0 +1,9 @@
+Which nodes stored the acknowledged tombstones of runs B and B2: lines
+"metabase PUT" with the tombstone's address in each node's log.
+
+s06 stored tombstones: B: 98 of 98  B2: 96 of 96
+s07 stored tombstones: B: 98 of 98  B2: 96 of 96
+s08 stored tombstones: B: 98 of 98  B2: 96 of 96
+s05 stored tombstones: B: 98 of 98  B2: 36 of 96   (the node that was stopped)
+
+Object counters of s05..s08 before run B (metric neofs_node_object_counter, type "phy", both shards): 6485 6479 6468 6506

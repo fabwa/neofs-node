@@ -1,0 +1,51 @@
+21:24:02 e=47 E: put 80 objects via s02 into EC container 5KPVgB8ARHARhH4MwnHbNW1u7W3soi2umHPn9EZC2zfQ
+80
+== E-0 (21:25:15, epoch 48); columns: s01 s02 s03 s04
+     28 HH-H
+     23 HHH-
+     16 -HHH
+     13 H-HH
+21:25:15 e=48 E: set shard 9sy2ZthHUTL12465zRHqs5 of s03 and shard NrCDka7hxJHfHhTkCQu6kK of s04 read-only
+Shard mode update request successfully sent.
+Shard mode update request successfully sent.
+21:25:16 e=49 E: delete all 80 via s02
+acked=80 failed=0
+21:25:41 e=49 E: set both shards read-write again
+Shard mode update request successfully sent.
+Shard mode update request successfully sent.
+== E-1.objects (21:26:28, epoch 50); columns: s01 s02 s03 s04
+     30 RRRR
+     21 RRHR
+     19 RRRH
+     10 RRHH
+== E-1.tombstones (21:27:32, epoch 51); columns: s01 s02 s03 s04
+     80 HHHH
+21:27:32 e=51 E: what a client sees right after
+  via s01: readable=20 removed=60 notfound=0 error=0
+  via s02: readable=20 removed=60 notfound=0 error=0
+  via s03: readable=20 removed=60 notfound=0 error=0
+  via s04: readable=20 removed=60 notfound=0 error=0
+== E-2.objects.mid-life (21:30:16, epoch 53); columns: s01 s02 s03 s04
+     30 RRRR
+     21 RRHR
+     19 RRRH
+     10 RRHH
+== E-3.objects.after-expiry (21:33:40, epoch 57); columns: s01 s02 s03 s04
+     30 ----
+     21 --H-
+     19 ---H
+      5 H-HH
+      5 -HHH
+== E-4.objects.settled (21:37:53, epoch 61); columns: s01 s02 s03 s04
+     30 ----
+     21 --H-
+     19 ---H
+      5 H-HH
+      5 -HHH
+21:37:53 e=61 E: what a client sees at the end (HEAD)
+  via s01: readable=50 removed=0 notfound=30 error=0
+  via s02: readable=50 removed=0 notfound=30 error=0
+  via s03: readable=50 removed=0 notfound=30 error=0
+  via s04: readable=50 removed=0 notfound=30 error=0
+21:39:38 e=63 E: full GET through s02 at the end: readable=10 not-readable=70 of 80
+21:39:38 e=63 E: done

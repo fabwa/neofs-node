@@ -1,0 +1,50 @@
+20:54:20 e=18 A: put 60 objects via s02 into Ac7rUkthj83NWJvTeYjw5o5grXcf2hfftKKkkJGZe2ko
+60
+== A2-0 (20:55:45, epoch 20); columns: s01 s02 s03 s04
+     16 H-H-
+     11 H--H
+      9 -HH-
+      9 -H-H
+      9 --HH
+      6 HH--
+20:55:45 e=20 A: shards of s01: 2ucASMsrt4yh2Bh4RK9DUD 7FpmDshaAVTFmETMU78Fxq ; set shard 2ucASMsrt4yh2Bh4RK9DUD of s01 read-only
+Shard mode update request successfully sent.
+Shard 2ucASMsrt4yh2Bh4RK9DUD: Mode: read-only Shard 7FpmDshaAVTFmETMU78Fxq: Mode: read-write 
+20:55:46 e=20 A: delete all 60 via s02
+acked=60 failed=0
+20:56:06 e=20 A: set shard 2ucASMsrt4yh2Bh4RK9DUD of s01 read-write again
+Shard mode update request successfully sent.
+Shard 7FpmDshaAVTFmETMU78Fxq: Mode: read-write Shard 2ucASMsrt4yh2Bh4RK9DUD: Mode: read-write 
+== A2-1.objects (20:57:13, epoch 21); columns: s01 s02 s03 s04
+     42 RRRR
+     18 HRRR
+== A2-1.tombstones (20:58:19, epoch 22); columns: s01 s02 s03 s04
+     60 HHHH
+20:58:19 e=22 A: what a client sees right after (objects)
+  via s01: readable=18 removed=42 notfound=0 error=0
+  via s02: readable=5 removed=55 notfound=0 error=0
+  via s03: readable=5 removed=55 notfound=0 error=0
+  via s04: readable=6 removed=54 notfound=0 error=0
+== A2-2.objects.mid-life (21:00:33, epoch 24); columns: s01 s02 s03 s04
+     42 RRRR
+     18 HRRR
+== A2-2.tombstones.mid-life (21:01:39, epoch 25); columns: s01 s02 s03 s04
+     60 HHHH
+== A2-3.objects.after-expiry (21:04:00, epoch 28); columns: s01 s02 s03 s04
+     42 ----
+      8 H-H-
+      5 HH--
+      5 H--H
+== A2-3.tombstones.after-expiry (21:04:56, epoch 29); columns: s01 s02 s03 s04
+     60 ----
+== A2-4.objects.settled (21:06:27, epoch 30); columns: s01 s02 s03 s04
+     42 ----
+      8 H-H-
+      5 HH--
+      5 H--H
+21:06:27 e=30 A: what a client sees at the end (objects)
+  via s01: readable=18 removed=0 notfound=42 error=0
+  via s02: readable=18 removed=0 notfound=42 error=0
+  via s03: readable=18 removed=0 notfound=42 error=0
+  via s04: readable=18 removed=0 notfound=42 error=0
+21:07:29 e=31 A: done

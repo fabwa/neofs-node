@@ -1,0 +1,12 @@
+21:27:01 e=50 B2: stored 96 objects in 8 containers
+
+  s05 holds 82489 objects
+  s06 holds 82744 objects
+  s07 holds 82533 objects
+  s08 holds 82364 objects
+21:27:01 e=50 B2: stop s05
+21:27:36 e=51 B2: deletes acknowledged=96 failed=0
+21:27:36 e=51 B2: start s05 (down for 33 s)
+21:27:41 e=51 B2: s05 is ready
+
+21:39:33 e=63 B2: done

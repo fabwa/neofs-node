@@ -1,0 +1,28 @@
+21:07:56 e=31 B: objects per node in the ballast container: (see policer metrics below)
+21:07:56 e=31 B: put 100 objects via s06 into CXc5c3ww7vYc5nPf9uqLvavLbed725HYc1ePi8PV6ZzE
+98
+== B-0 (21:09:39, epoch 33); columns: s05 s06 s07 s08
+     20 -H-H
+     18 HH--
+     17 --HH
+     16 H--H
+     14 H-H-
+     13 -HH-
+21:09:39 e=33 B: stop s05
+21:09:40 e=33 B: delete all 100 via s06
+acked=98 failed=0
+21:10:09 e=34 B: start s05 (down for 29 s)
+21:10:11 e=34 B: s05 is ready
+21:12:56 e=36 B: +165s  s05 still has 18 of its objects, has 98 tombstones of 98; objects readable anywhere: 61
+21:15:57 e=39 B: +346s  s05 still has 0 of its objects, has 44 tombstones of 98; objects readable anywhere: 52
+21:18:29 e=42 B: +498s  s05 still has 0 of its objects, has 0 tombstones of 98; objects readable anywhere: 52
+== B-final.objects (21:19:19, epoch 43); columns: s05 s06 s07 s08
+     98 ----
+== B-final.tombstones (21:20:09, epoch 43); columns: s05 s06 s07 s08
+     98 ----
+21:20:09 e=43 B: what a client sees at the end
+  via s05: readable=0 removed=0 notfound=98 error=0
+  via s06: readable=0 removed=0 notfound=98 error=0
+  via s07: readable=0 removed=0 notfound=98 error=0
+  via s08: readable=0 removed=0 notfound=98 error=0
+21:21:55 e=45 B: done
