@@ -1,0 +1,8 @@
+02:07:55 e=4571 MI2 all online: PUT of 70 MiB objects via s01: 4 of 4 acknowledged
+  GET via s02: ok=4 maintenance=0 other=0 | via s05 (outside): ok=4 maintenance=0 other=0
+02:08:43 e=4571 MI2 s03 stopped 45 s ago
+  GET of the 4 existing objects via s01: ok=4 maintenance=0 other=0 | via s02: ok=4 maintenance=0 other=0 | via s04: ok=4 maintenance=0 other=0 | via s05 (outside): ok=4 maintenance=0 other=0
+  PUT via s01: 3 of 3 acknowledged
+  PUT via s05 (outside): 3 of 3 acknowledged
+02:09:57 e=4573 MI2 s03 started again: GET of the 4 via s05: ok=4 maintenance=0 other=0
+  cleanup: acked=10 failed=0

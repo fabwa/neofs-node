@@ -1,0 +1,7 @@
+02:21:36 e=4584 MM2 put 80 objects
+02:23:06 e=4586 MM2 s03 in maintenance (network map shows it): DELETE of 12 objects s03 holds, through s01 (container node); what the client printed:
+            8 exit=0 Object <id> removed successfully. ID: <id> CID: <id> 
+            4 exit=1 Error: rpc error: deleting <id> object: remove object via client: status: code = 1027 message = node is under maintenance 
+02:24:56 e=4587 MM2 s03 stopped 45 s ago: DELETE of 12 objects s03 holds, through s01; what the client printed:
+           12 exit=0 Object <id> removed successfully. ID: <id> CID: <id> 
+02:25:10 e=4588 MM2 s03 started again

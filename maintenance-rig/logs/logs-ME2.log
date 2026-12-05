@@ -1,0 +1,26 @@
+create st-rep2-1796429557: 200  create st-wo3-1796429557: 200
+put 30 into st-rep2-1796429557: 200 x30  
+put 30 into st-wo3-1796429557: 200 x30  
+st-rep2-1796429557 container 4hkvQWAMgC2QY5CJV7doW7eKpW4nTWp4pq45YxmPpJkG nodes: s01 s03 s04 s05 s06 s07 
+st-wo3-1796429557 container 2QJMZryT5cZ6oXfAwqCNsVkT5brK57GMogDnDqWXGByZ nodes: s01 s02 s04 s05 s07 s08 
+00:12:49 e=4458 ME2 baseline
+  [all online] st-rep2-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] st-wo3-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0
+00:12:57 e=4458 ME2 s03 stopped (docker stop), same epoch
+  [first epoch] st-rep2-1796429557: GET x60: 200 x48  500 x12  | HEAD x30: 200 x24  500 x6  | PUT x20: 200 x14  500 x6  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [first epoch] st-wo3-1796429557: GET x60: 200 x47  500 x13  | HEAD x30: 200 x22  500 x8  | PUT x20: 200 x16  500 x4  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [first epoch] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=8
+00:13:52 e=4459 ME2 one epoch after the stop
+  [in the network map] st-rep2-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [in the network map] st-wo3-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [in the network map] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=8
+00:15:48 e=4461 ME2 two epochs later
+  [+2 epochs] st-rep2-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [+2 epochs] st-wo3-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [+2 epochs] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=8
+  last error body: 
+00:16:53 e=4462 ME2 s03 started again
+  [online again] st-rep2-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] st-wo3-1796429557: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0

@@ -1,0 +1,26 @@
+create mm-rep2-1796429178: 200  create mm-wo3-1796429178: 200
+put 30 into mm-rep2-1796429178: 200 x30  
+put 30 into mm-wo3-1796429178: 200 x30  
+mm-rep2-1796429178 container 8E4RsPy21wDZDT2RMYThmmF3Xk7w9bH2nQTnJZVUn15L nodes: s01 s03 s04 s06 s07 s08 
+mm-wo3-1796429178 container ATZ6qR4C8t4vmSy2Hubw5Dc8gaaaDWSQbemx63hYxFrp nodes: s01 s02 s05 s06 s07 s08 
+00:06:30 e=4451 ME baseline
+  [all online] mm-rep2-1796429178: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] mm-wo3-1796429178: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0
+00:06:37 e=4452 ME s03 switched to maintenance, same epoch
+  [first epoch] mm-rep2-1796429178: GET x60: 200 x40  500 x20  | HEAD x30: 200 x13  500 x17  | PUT x20: 200 x15  500 x5  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [first epoch] mm-wo3-1796429178: GET x60: 200 x40  500 x20  | HEAD x30: 200 x23  500 x7  | PUT x20: 200 x16  500 x4  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [first epoch] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=1, flagged incomplete=7
+00:07:47 e=4453 ME network map shows maintenance
+  [in the network map] mm-rep2-1796429178: GET x60: 200 x41  500 x19  | HEAD x30: 200 x19  500 x11  | PUT x20: 200 x15  500 x5  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [in the network map] mm-wo3-1796429178: GET x60: 200 x51  500 x9  | HEAD x30: 200 x27  500 x3  | PUT x20: 200 x15  500 x5  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [in the network map] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=1, flagged incomplete=7
+00:10:43 e=4456 ME three epochs later
+  [+3 epochs] mm-rep2-1796429178: GET x60: 200 x41  500 x19  | HEAD x30: 200 x17  500 x13  | PUT x20: 200 x17  500 x3  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x4  500/0keys x2  
+  [+3 epochs] mm-wo3-1796429178: GET x60: 200 x47  500 x13  | HEAD x30: 200 x24  500 x6  | PUT x20: 200 x13  500 x7  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [+3 epochs] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=2, flagged incomplete=6
+  last error body: 
+00:11:49 e=4457 ME s03 online again
+  [online again] mm-rep2-1796429178: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] mm-wo3-1796429178: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0

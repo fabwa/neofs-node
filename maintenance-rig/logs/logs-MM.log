@@ -1,0 +1,7 @@
+01:50:20 e=4553 MM put 110 objects
+01:51:20 e=4554 MM 58 of them are on s03
+01:51:41 e=4555 MM s03 in maintenance: DELETE of 10 through s01: acked=8 failed=2 | DELETE of 10 through s05 (outside): acked=10 failed=0
+  errors:       1 Error: rpc error: deleting DgFRSeejgnwJuT97n1Npq9XNX3vD7BU2GAiWP3655rg1 object: remove object via client: stat;      1 Error: rpc error: deleting F49gj8dPRcBgU5FeohGUnCgu7B1AAgLEABjVVYfg4Fyq object: remove object via client: stat;
+01:53:27 e=4556 MM s03 stopped 45 s ago: DELETE of 10 through s01: acked=10 failed=0 | DELETE of 10 through s05 (outside): acked=10 failed=0
+  errors: 
+01:53:38 e=4557 MM s03 started again

@@ -1,0 +1,4 @@
+00:22:07 e=4467 MG online sent 30s after an epoch change | in maintenance: netmap=MAINTENANCE node=MAINTENANCE | +1: netmap=ONLINE node=ONLINE | +2: netmap=ONLINE node=ONLINE | +3: netmap=ONLINE node=ONLINE
+00:27:08 e=4472 MG online sent 56s after an epoch change | in maintenance: netmap=MAINTENANCE node=MAINTENANCE | +1: netmap=ONLINE node=ONLINE | +2: netmap=ONLINE node=ONLINE | +3: netmap=ONLINE node=ONLINE
+00:32:15 e=4477 MG online sent 58s after an epoch change | in maintenance: netmap=MAINTENANCE node=MAINTENANCE | +1: netmap=ONLINE node=ONLINE | +2: netmap=ONLINE node=ONLINE | +3: netmap=ONLINE node=ONLINE
+00:37:22 e=4482 MG online sent 59s after an epoch change | in maintenance: netmap=MAINTENANCE node=MAINTENANCE | +1: netmap=ONLINE node=ONLINE | +2: netmap=ONLINE node=ONLINE | +3: netmap=ONLINE node=ONLINE

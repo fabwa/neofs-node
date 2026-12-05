@@ -1,0 +1,16 @@
+02:05:30 e=4568 MO container without reserve nodes (REP 2 over exactly s03 and s04): 2kbYMhrtY7HYxrbNmKR5d3Rz3hhVWByHsUgHxPaAr4jE; nodes: BenchNode: s03 BenchNode: s04 
+  all online, PUT x4 into it through s04 (container node):
+            4 exit=0  OID: <id> CID: <id> 
+  all online, PUT x4 through s05 (outside):
+            4 exit=0  OID: <id> CID: <id> 
+02:06:51 e=4570 MO s03 in maintenance (network map shows it)
+  (c) PUT x6 into the container without reserve nodes, through s04 (container node):
+            6 exit=0  OID: <id> CID: <id> 
+  (c) PUT x6 through s05 (outside):
+            6 exit=5  OID: <id> CID: <id> 
+  (a) DELETE of 14 objects s03 holds, through s05 (outside); what the CLI printed:
+            7 exit=0 Object <id> removed successfully. ID: <id> CID: <id> 
+            7 exit=5 Object <id> removed partially (incomplete status). ID: <id> CID: <id> 
+  tombstones right after (letters s01 s02 s03 s04): --MR x2  -RM- x2  R-M- x2  RHM- x1  RRMR x7  
+02:07:31 e=4570 MO s03 online again. (b) objects written during the maintenance that have a copy on s03: through a container node 5 of 12 (-H-H x3  -HH- x3  H-H- x2  HH-- x4  ); through an outside node 0 of 12 (-H-H x7  H--H x1  HH-- x4  )
+02:07:51 e=4571 MO done

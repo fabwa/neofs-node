@@ -1,0 +1,24 @@
+00:55:15 e=4499 MK start
+  online: network map says ONLINE (version there: v0.58.2-119-g036198df6); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+00:55:39 e=4500 MK set-status maintenance, one epoch later
+  in maintenance: network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  restart, binary: s03: Version: v0.58.2-119-g036198df6 
+00:55:59 e=4500 MK restarted with the same binary
+  20 s after the restart: network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +1 epoch(s): network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +2 epoch(s): network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+00:58:39 e=4503 MK set-status online, one epoch later
+  online: network map says ONLINE (version there: v0.58.2-119-g036198df6); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+00:59:43 e=4504 MK set-status maintenance, one epoch later
+  in maintenance: network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  restart, binary: s03: Version: v0.58.2-119-g036198df6-vtest 
+01:00:04 e=4504 MK restarted with a binary of another version (same code)
+  20 s after the restart: network map says MAINTENANCE (version there: v0.58.2-119-g036198df6); node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +1 epoch(s): network map says ONLINE (version there: v0.58.2-119-g036198df6-vtest); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +2 epoch(s): network map says ONLINE (version there: v0.58.2-119-g036198df6-vtest); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +3 epoch(s): network map says ONLINE (version there: v0.58.2-119-g036198df6-vtest); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  restart, binary: s03: Version: v0.58.2-119-g036198df6 
+01:03:04 e=4507 MK original binary back
+  20 s after the restart: network map says ONLINE (version there: v0.58.2-119-g036198df6-vtest); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +1 epoch(s): network map says ONLINE (version there: v0.58.2-119-g036198df6); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +2 epoch(s): network map says ONLINE (version there: v0.58.2-119-g036198df6); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0

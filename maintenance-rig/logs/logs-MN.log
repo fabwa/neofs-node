@@ -1,0 +1,8 @@
+01:53:47 e=4557 MN put 30 EC 2/1 objects
+  test of the listing for one object, per node (s01 s02 s03 s04): 0111
+01:54:44 e=4558 MN 21 objects have a part on s03; parts per node s01 s02 s03 s04 (digits), all online: 0111 x7  1011 x4  1012 x1  1110 x6  1210 x1  2110 x2  
+01:54:44 e=4558 MN s03 stopped
+01:56:36 e=4560 MN one epoch later (s03 cannot answer, its digit is 0): 0102 x2  0201 x2  1002 x2  1101 x8  1200 x3  2001 x2  2100 x2  
+01:57:19 e=4560 MN two epochs later: 0102 x2  0201 x2  1002 x2  1101 x8  1200 x3  2001 x2  2100 x2  
+01:59:16 e=4562 MN two epochs after the start: 0111 x7  1011 x5  1110 x9  
+CHAIN3-DONE

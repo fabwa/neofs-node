@@ -1,0 +1,26 @@
+create nm-rep2-1796432687: 200  create nm-wo3-1796432687: 200
+put 30 into nm-rep2-1796432687: 200 x30  
+put 30 into nm-wo3-1796432687: 200 x30  
+nm-rep2-1796432687 container 8NoBRWdcBg4fgjcZnoXB51AyEhf77TqKRonMrJA9FPqd nodes: s01 s02 s04 s05 s06 s08 
+nm-wo3-1796432687 container 2XrqWehgb3oUBkfbbqpBCE3W1GNQvZZox3K9XoW84f3j nodes: s01 s02 s04 s05 s07 s08 
+01:04:59 e=4509 ME3 (gateway with peers_from_netmap: true) baseline
+  [all online] nm-rep2-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] nm-wo3-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [all online] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0
+01:05:06 e=4509 ME3 (gateway with peers_from_netmap: true) s03 switched to maintenance, same epoch
+  [first epoch] nm-rep2-1796432687: GET x60: 200 x51  500 x9  | HEAD x30: 200 x24  500 x6  | PUT x20: 200 x17  500 x3  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [first epoch] nm-wo3-1796432687: GET x60: 200 x44  500 x16  | HEAD x30: 200 x23  500 x7  | PUT x20: 200 x16  500 x4  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x5  500/0keys x1  
+  [first epoch] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=2, flagged incomplete=6
+01:05:46 e=4510 ME3 (gateway with peers_from_netmap: true) network map shows maintenance
+  [in the network map] nm-rep2-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [in the network map] nm-wo3-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [in the network map] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=4, flagged incomplete=4
+01:08:42 e=4513 ME3 (gateway with peers_from_netmap: true) three epochs later
+  [+3 epochs] nm-rep2-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [+3 epochs] nm-wo3-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [+3 epochs] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=4, flagged incomplete=4
+  last error body: 
+01:09:53 e=4514 ME3 (gateway with peers_from_netmap: true) s03 online again
+  [online again] nm-rep2-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] nm-wo3-1796432687: GET x60: 200 x60  | HEAD x30: 200 x30  | PUT x20: 200 x20  | LIST of the 30 pre- keys x6 (status/keys returned): 200/30keys x6  
+  [online again] native search x8 through s05 (outside) in a container that includes s03: failed with maintenance=0, flagged incomplete=0

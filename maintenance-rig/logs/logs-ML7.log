@@ -1,0 +1,27 @@
+01:30:55 e=4534 ML7 put 40 objects via s01
+01:31:31 e=4535 ML7 s03 switched to maintenance; same epoch (network map still says online):
+  PUT via s01 (container node): 8 of 8 acknowledged
+  PUT via s05 (outside node): 8 of 8 acknowledged
+01:32:16 e=4536 ML7 network map shows maintenance
+  PUT via s01: 12 of 12 acknowledged
+  PUT via s05: 12 of 12 acknowledged
+  where the new objects are (s01 s02 s03 s04): --MH x1  -HM- x4  -HMH x4  H-M- x1  H-MH x9  HHM- x5  
+  DELETE of 16 objects s03 holds, via s05 (outside node): acked=16 failed=0
+  DELETE of 8 objects s03 does not hold, via s05: acked=8 failed=0
+  the 16 deleted objects s03 holds, per node: --MR x3  -RM- x4  H-MR x1  R-M- x1  RRMR x7  
+01:39:29 e=4543 ML7 7 epochs in maintenance; before going online: deleted objects per node: -HM- x1  -HMH x3  H-M- x4  H-MH x4  HHM- x4  
+01:39:34 e=4543 ML7 s03 set online (flag cleared, network map follows)
+  deleted objects, asked on each node itself: -HH- x1  -HHH x3  H-H- x4  H-HH x4  HHH- x4  
+  client reads of the deleted objects via s05 (outside), 4 tries each: served=64 removed=0 notfound=0 maintenance=0 other=0
+  client reads of the deleted objects via s02, 2 tries each: served=32 removed=0 notfound=0 maintenance=0 other=0
+  objects written during maintenance, per node: --HH x1  -H-H x3  -HH- x4  -HHH x1  H--H x8  H-H- x1  H-HH x1  HH-- x5  
+  online +1 epochs (e=4545): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x2  HH-- x3  HHH- x1  
+  online +2 epochs (e=4546): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +3 epochs (e=4547): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +4 epochs (e=4548): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +5 epochs (e=4549): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +6 epochs (e=4550): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +7 epochs (e=4551): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+  online +8 epochs (e=4552): deleted: --HH x5  -HH- x6  H-H- x5  | via s05 x2: served=32 removed=0 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x4  -H-H x3  -HH- x6  H--H x5  H-H- x3  HH-- x3  
+01:49:15 e=4552 ML7 done
+CHAIN2-DONE

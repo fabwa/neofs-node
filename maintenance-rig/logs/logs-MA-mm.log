@@ -1,0 +1,26 @@
+23:30:19 e=4416 MA[mm] put 24 objects via s05
+23:30:42 e=4416 MA[mm] 13 of them are on s07
+  start: netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+Network status update request successfully sent.
+23:31:04 e=4417 MA[mm] s07 in maintenance
+  in maintenance, node up: netmap(s07)=MAINTENANCE | objects by letters s05 s06 s07 s08: --MH x3  -HM- x4  H-M- x6  | live copies: 1 copies: 13 objects  
+23:31:17 e=4417 MA[mm] s07 stopped
+  20 s after stop: netmap(s07)=MAINTENANCE | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +1 epochs (e=4418): netmap(s07)=MAINTENANCE | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +2 epochs (e=4419): netmap(s07)=MAINTENANCE | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +3 epochs (e=4420): netmap(s07)=MAINTENANCE | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +4 epochs (e=4421): netmap(s07)=absent | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +5 epochs (e=4422): netmap(s07)=absent | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+  stop +6 epochs (e=4423): netmap(s07)=absent | objects by letters s05 s06 s07 s08: --EH x3  -HE- x4  H-E- x6  | live copies: 1 copies: 13 objects  
+23:37:45 e=4423 MA[mm] s07 started
+  node says: Network status: OFFLINE Health status: READY 
+  20 s after start: netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+  node says: Network status: ONLINE Health status: READY 
+  start +1 epochs (e=4424): netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+  node says: Network status: ONLINE Health status: READY 
+  start +2 epochs (e=4425): netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+  node says: Network status: ONLINE Health status: READY 
+  start +3 epochs (e=4426): netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+  node says: Network status: ONLINE Health status: READY 
+  start +4 epochs (e=4427): netmap(s07)=ONLINE | objects by letters s05 s06 s07 s08: --HH x3  -HH- x4  H-H- x6  | live copies: 2 copies: 13 objects  
+23:41:54 e=4427 MA[mm] done

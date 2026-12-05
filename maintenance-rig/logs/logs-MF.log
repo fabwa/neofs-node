@@ -1,0 +1,14 @@
+23:53:07 e=4438 MF start: netmap=ONLINE node=ONLINE
+  set-status offline: Network status update request successfully sent.
+23:54:34 e=4440 MF two epochs later: netmap=absent node=OFFLINE
+  set-status online: Network status update request successfully sent.
+  online +1 epochs (e=4441): netmap=ONLINE node=ONLINE
+  online +2 epochs (e=4442): netmap=ONLINE node=ONLINE
+  online +3 epochs (e=4443): netmap=ONLINE node=ONLINE
+  online +4 epochs (e=4444): netmap=absent node=OFFLINE
+  online +5 epochs (e=4445): netmap=absent node=OFFLINE
+  online +6 epochs (e=4446): netmap=absent node=OFFLINE
+  online +7 epochs (e=4447): netmap=absent node=OFFLINE
+  set-status online once more: Network status update request successfully sent.
+00:03:45 e=4449 MF two epochs later: netmap=ONLINE node=ONLINE
+00:05:45 e=4451 MF after a restart: netmap=ONLINE node=ONLINE

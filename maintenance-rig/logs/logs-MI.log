@@ -1,0 +1,10 @@
+00:45:11 e=4489 MI all online: PUT of 70 MiB objects via s01: 4 of 4 acknowledged
+  GET via s02: ok=4 maintenance=0 other=0 | via s05 (outside): ok=4 maintenance=0 other=0
+00:45:24 e=4490 MI s03 in maintenance (network map shows it)
+  GET of the 4 existing objects via s01: ok=2 maintenance=2 other=0 | via s02: ok=3 maintenance=1 other=0 | via s04: ok=2 maintenance=2 other=0 | via s05 (outside): ok=3 maintenance=1 other=0
+  PUT via s01:     put error: Error: rpc error: finish object stream: status: code = 1027 message = node is under maintenance
+    put error: Error: rpc error: finish object stream: status: code = 1027 message = node is under maintenance
+1 of 3 acknowledged
+  PUT via s05 (outside): 3 of 3 acknowledged
+00:46:26 e=4491 MI s03 online again: GET of the 4 via s05: ok=4 maintenance=0 other=0
+  cleanup: acked=8 failed=0

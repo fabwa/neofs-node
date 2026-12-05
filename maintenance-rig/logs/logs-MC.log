@@ -1,0 +1,15 @@
+00:01:49 e=4447 MC put: 24 REP objects, 16 EC 2/1 objects
+  all online: search finds (of 24) via s01: 24, s02: 24, s05 (outside): 24; EC (of 16) via s01: 16, s05: 16
+  all online: EC HEAD via s02: ok=16 maintenance=0 notfound=0 other=0 | EC GET via s05: ok=16 maintenance=0 notfound=0 other=0
+00:02:39 e=4448 MC s03 in maintenance (network map shows it)
+  search finds (of 24) via s01: 24 (says: may be incomplete), s02: 24 (says: may be incomplete), s04: 24 (says: may be incomplete), s05 (outside): error: maintenance; EC (of 16) via s01: 16, s05: error: maintenance
+  EC HEAD x2 via s01: ok=32 maintenance=0 notfound=0 other=0 | via s02: ok=32 maintenance=0 notfound=0 other=0 | via s05: ok=26 maintenance=6 notfound=0 other=0
+  EC GET x2 via s01: ok=16 maintenance=16 notfound=0 other=0 | via s05: ok=12 maintenance=20 notfound=0 other=0
+  EC PUT via s01: 8 of 8 acknowledged; via s05: 8 of 8 acknowledged
+  EC DELETE of 6 via s01: acked=6 failed=0
+00:03:39 e=4449 MC s01 and s03 both in maintenance: 2 nodes MAINTENANCE in the network map
+  3 REP objects with both copies on s01+s03: HEAD x2 via s02: ok=0 maintenance=6 notfound=0 other=0 | via s05: ok=0 maintenance=6 notfound=0 other=0
+  21 REP objects with a copy on s02 or s04: HEAD x2 via s02: ok=38 maintenance=4 notfound=0 other=0 | via s05: ok=30 maintenance=12 notfound=0 other=0
+  EC 2/1 objects (not deleted): HEAD x2 via s02: ok=20 maintenance=0 notfound=0 other=0 | GET via s05: ok=1 maintenance=9 notfound=0 other=0
+  search REP (of 24) via s02: 21 (says: may be incomplete), s05: error: maintenance
+00:04:44 e=4450 MC both online again: 0 nodes MAINTENANCE; search REP via s05: 24

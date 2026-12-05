@@ -1,0 +1,21 @@
+00:47:51 e=4492 MJ put: 90 REP objects, 16 EC objects
+00:48:40 e=4493 MJ 38 of the REP objects are on s03
+  [all online] REP 2, 12 objects s03 holds: HEAD x4 through s05 (outside): 48 ok, 0 maintenance, 0 other | GET x2 through s05: 24 ok, 0 maintenance, 0 other
+  [all online] REP 2, the 10 of them that a container node without a copy has to fetch (HEAD x2 through each non-holder): 40 ok, 0 maintenance, 0 other
+  [all online] EC 2/1, 16 objects: GET x2 through s01 (container node): 32 ok, 0 maintenance, 0 other | GET x2 through s05: 32 ok, 0 maintenance, 0 other | HEAD x2 through s05: 32 ok, 0 maintenance, 0 other
+  [all online] search x8 through s05: REP container: 8 complete, 0 flagged incomplete, 0 failed | through s01: 8 complete, 0 flagged incomplete, 0 failed
+  [all online] DELETE of 16 objects s03 holds, through s01: acked=16 failed=0 | PUT x10 through s01: 10 acknowledged, through s05: 10 acknowledged
+00:50:30 e=4495 MJ s03 in maintenance (network map shows it)
+  [maintenance] REP 2, 12 objects s03 holds: HEAD x4 through s05 (outside): 26 ok, 22 maintenance, 0 other | GET x2 through s05: 10 ok, 14 maintenance, 0 other
+  [maintenance] REP 2, the 10 of them that a container node without a copy has to fetch (HEAD x2 through each non-holder): 24 ok, 16 maintenance, 0 other
+  [maintenance] EC 2/1, 16 objects: GET x2 through s01 (container node): 20 ok, 12 maintenance, 0 other | GET x2 through s05: 19 ok, 13 maintenance, 0 other | HEAD x2 through s05: 29 ok, 3 maintenance, 0 other
+  [maintenance] search x8 through s05: REP container: 0 complete, 7 flagged incomplete, 1 failed | through s01: 0 complete, 8 flagged incomplete, 0 failed
+  [maintenance] DELETE of 0 objects s03 holds, through s01: acked=0 failed=0 | PUT x10 through s01: 10 acknowledged, through s05: 10 acknowledged
+00:52:34 e=4497 MJ s03 online again
+00:53:20 e=4497 MJ s03 stopped 45 s ago (network map still says ONLINE)
+  [stopped] REP 2, 12 objects s03 holds: HEAD x4 through s05 (outside): 48 ok, 0 maintenance, 0 other | GET x2 through s05: 24 ok, 0 maintenance, 0 other
+  [stopped] REP 2, the 10 of them that a container node without a copy has to fetch (HEAD x2 through each non-holder): 40 ok, 0 maintenance, 0 other
+  [stopped] EC 2/1, 16 objects: GET x2 through s01 (container node): 32 ok, 0 maintenance, 0 other | GET x2 through s05: 32 ok, 0 maintenance, 0 other | HEAD x2 through s05: 32 ok, 0 maintenance, 0 other
+  [stopped] search x8 through s05: REP container: 0 complete, 8 flagged incomplete, 0 failed | through s01: 0 complete, 8 flagged incomplete, 0 failed
+  [stopped] DELETE of 0 objects s03 holds, through s01: acked=0 failed=0 | PUT x10 through s01: 10 acknowledged, through s05: 10 acknowledged
+00:54:33 e=4499 MJ s03 started again

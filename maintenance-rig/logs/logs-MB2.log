@@ -1,0 +1,26 @@
+23:31:01 e=4417 MB2 put 40 objects via s01
+23:31:39 e=4417 MB2 s03 switched to maintenance; same epoch (network map still says online):
+  PUT via s01 (container node): 8 of 8 acknowledged
+  PUT via s05 (outside node): 8 of 8 acknowledged
+23:32:10 e=4418 MB2 network map shows maintenance
+  PUT via s01: 12 of 12 acknowledged
+  PUT via s05: 12 of 12 acknowledged
+  where the new objects are (s01 s02 s03 s04): --MH x5  -HM- x1  -HMH x5  H-MH x8  HHM- x5  
+  DELETE of 16 objects s03 holds, via s01: acked=10 failed=5
+  DELETE of 8 objects s03 does not hold, via s05: acked=8 failed=0
+  the 10 deleted objects s03 holds, per node: RRMR x10  
+23:34:14 e=4420 MB2 2 epochs in maintenance; before going online: deleted objects per node: RRMR x10  
+23:34:18 e=4420 MB2 s03 set online (flag cleared, network map follows)
+  deleted objects, asked on each node itself: RRRR x10  
+  client reads of the deleted objects via s05 (outside), 4 tries each: served=0 removed=40 notfound=0 maintenance=0 other=0
+  client reads of the deleted objects via s02, 2 tries each: served=0 removed=20 notfound=0 maintenance=0 other=0
+  objects written during maintenance, per node: --HH x5  -H-H x5  -HH- x1  H--H x8  HH-- x5  
+  online +1 epochs (e=4421): deleted: RRRR x10  | via s05 x2: served=0 removed=20 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x2  H-HH x1  HH-- x3  
+  online +2 epochs (e=4422): deleted: RRRR x10  | via s05 x2: served=0 removed=20 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +3 epochs (e=4423): deleted: RRRR x10  | via s05 x2: served=0 removed=20 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +4 epochs (e=4424): deleted: -RRR x4  RRRR x6  | via s05 x2: served=0 removed=20 notfound=0 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +5 epochs (e=4425): deleted: ---- x10  | via s05 x2: served=0 removed=0 notfound=20 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +6 epochs (e=4426): deleted: ---- x10  | via s05 x2: served=0 removed=0 notfound=20 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +7 epochs (e=4427): deleted: ---- x10  | via s05 x2: served=0 removed=0 notfound=20 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+  online +8 epochs (e=4428): deleted: ---- x10  | via s05 x2: served=0 removed=0 notfound=20 maintenance=0 other=0 | written during maintenance: --HH x5  -H-H x5  -HH- x2  H--H x6  H-H- x3  HH-- x3  
+23:43:04 e=4428 MB2 done
