@@ -1,0 +1,15 @@
+18:15:19 e=22019 MK start
+  online: network map says ONLINE (version there: v0.59.0-m6-pr4404); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+18:15:38 e=22020 MK set-status maintenance, one epoch later
+  in maintenance: network map says MAINTENANCE (version there: v0.59.0-m6-pr4404); node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+18:15:52 e=22021 MK still in maintenance
+  20 s after the restart: network map says MAINTENANCE (version there: v0.59.0-m6-pr4404); node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  +1 epoch(s): network map says MAINTENANCE (version there: v0.59.0-m6-pr4404); node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+s03: Version: v0.59.0-m6-pr4404x 
+18:16:32 e=22023 MK restarted with a binary of another version
+  20 s after the restart: network map says ONLINE (version there: v0.59.0-m6-pr4404x); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +1 epoch(s): network map says ONLINE (version there: v0.59.0-m6-pr4404x); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +2 epoch(s): network map says ONLINE (version there: v0.59.0-m6-pr4404x); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  +3 epoch(s): network map says ONLINE (version there: v0.59.0-m6-pr4404x); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+18:17:30 e=22027 MK set-status online, one epoch later
+  online: network map says ONLINE (version there: v0.59.0-m6-pr4404x); node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0

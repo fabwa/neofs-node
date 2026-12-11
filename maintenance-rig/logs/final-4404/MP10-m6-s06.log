@@ -1,0 +1,6 @@
+18:16:42 MP10 s06 start: version v0.59.0-m6; network map/node/requests: ONLINE/ONLINE/serves
+  s06: in maintenance (MAINTENANCE/MAINTENANCE/refuses); online, 3 s later maintenance again; after 1, 2, 3 epoch changes: ONLINE/ONLINE/serves, ONLINE/ONLINE/serves, ONLINE/ONLINE/serves
+  s06: online; maintenance, 3 s later online again; after 1, 2, 3 epoch changes: ONLINE/ONLINE/serves, ONLINE/ONLINE/serves, ONLINE/ONLINE/serves
+  s06: in maintenance (MAINTENANCE/MAINTENANCE/refuses); online, 3 s later maintenance again; after 1, 2, 3 epoch changes: ONLINE/ONLINE/serves, ONLINE/ONLINE/serves, ONLINE/ONLINE/serves
+  s06: online; maintenance, 3 s later online again; after 1, 2, 3 epoch changes: ONLINE/ONLINE/serves, ONLINE/ONLINE/serves, ONLINE/ONLINE/serves
+18:22:35 MP10 s06 done: ONLINE/ONLINE/serves

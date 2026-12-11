@@ -1,0 +1,12 @@
+18:09:03 e=21995 MP1 start
+  online: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  set-status maintenance: exit=0 Network status update request successfully sent. 
+  one epoch later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+18:09:39 e=21998 MP1 node restarted (same binary)
+  20 s after the restart: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status maintenance again: exit=0 Network status update request successfully sent. 
+  right after the repeated command: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  two epochs later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status online: exit=0 Network status update request successfully sent. 
+  two epochs later: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+18:10:55 e=22002 MP1 done

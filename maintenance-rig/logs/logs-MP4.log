@@ -1,0 +1,24 @@
+16:11:51 e=21556 MP4 container 5DUCLKfr4DTZTY3u6vbBFsExb8RKgR2ooUtLnhgnF1Gr (REP 1 over s01..s04); node versions:       8 v0.59.0-m6 
+16:12:02 e=21557 MP4 s03 in maintenance, network map says MAINTENANCE
+  PUT through s01 (container node): 24 of 24 stored; 8 of 24 on none of s01 s02 s04
+    GET through s02: 8 of 24 fail (8 Error: rpc error: read header: status: code = 2049 message = object not found ;8 ;)
+    GET through s05: 8 of 24 fail (8 Error: rpc error: read header: status: code = 2049 message = object not found ;8 ;)
+    objects on s03 only: DELETE through s02, 3 objects: 3 exit=1 Error: rpc error: deleting <id> object: remove object via client: status: code = 2049 message = object not found ;
+    objects on s03 only: DELETE through s05, 5 objects: 5 exit=0 Object <id> removed successfully. ID: <id> CID: <id> ;
+    objects on another node: DELETE through s02, 4 objects: 4 exit=0 Object <id> removed successfully. ID: <id> CID: <id> ;
+  PUT through s05 (outside node): 24 of 24 stored; 0 of 24 on none of s01 s02 s04
+    GET through s02: 0 of 24 fail
+    GET through s05: 0 of 24 fail
+  PUT of 6 objects of 70 MiB through s01: 5 of 6 fail (5 exit=1 Error: rpc error: finish object stream: status: code = 2049 message = object not found ;)
+    of those stored: GET through s02: 0 of 1 fail
+  PUT of 6 objects of 70 MiB through s05: 0 of 6 fail
+    of those stored: GET through s02: 0 of 6 fail
+16:13:57 e=21564 MP4 s03 online again, network map says MAINTENANCE
+    small objects stored through s01 during the maintenance, without the 4 deleted ones: GET through s02: 5 of 20 fail (5 Error: rpc error: read header: status: code = 2052 message = object already removed ;5 ;)
+    big objects stored through s01 during the maintenance: GET through s02: 0 of 1 fail
+16:14:06 e=21565 MP4 s03 stopped (docker stop), network map says MAINTENANCE
+  PUT of 6 objects of 70 MiB through s01: 0 of 6 fail
+    of those stored: GET through s02: 0 of 6 fail
+16:15:17 e=21569 MP4 s03 started again, network map says MAINTENANCE; netmap ONLINE=7
+  container deleted
+16:15:18 e=21569 MP4 done

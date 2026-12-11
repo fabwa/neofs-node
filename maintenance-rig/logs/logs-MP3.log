@@ -1,0 +1,17 @@
+15:55:44 e=21496 MP3 start
+  online: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  set-status maintenance: exit=0 Network status update request successfully sent. 
+  one epoch later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status offline: exit=0 Network status update request successfully sent. 
+  two epochs later: network map says absent; node says OFFLINE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status online: exit=0 Network status update request successfully sent. 
+  two epochs later: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status online again: exit=0 Network status update request successfully sent. 
+  right after: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+15:57:17 e=21502 MP3 way out without a restart: maintenance, then online
+  set-status maintenance: exit=0 Network status update request successfully sent. 
+  one epoch later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+  set-status online: exit=0 Network status update request successfully sent. 
+  two epochs later: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  four more epochs later: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+15:59:17 e=21509 MP3 done: netmap ONLINE=8

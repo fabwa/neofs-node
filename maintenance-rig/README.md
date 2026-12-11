@@ -41,11 +41,39 @@ containers.
 | 5 | `maH.sh mm`, `maH.sh plain` | `logs/logs-MH-mm.log`, `logs/logs-MH-plain.log` |
 | 6, two nodes of one container | `maC.sh` | `logs/logs-MC.log`, the lines after "s01 and s03 both in maintenance" |
 
+Rows 3.4, 4.7, 4.8 and 4.9 and the second sentence of 4.1 were measured later,
+with epochs of 15 s. Builds there: `036198df6` as above; `m6` is that commit
+with the six changes merged for the issue (#4413 to #4416, #4425, #4426);
+`m6-4433` is `m6` with #4433; `m6-pr4404` is `m6` with #4404 (`m6-pr4404x`: the
+same with another version string). In these runs the node under test is named
+in the log; a HEAD of an object that the node does not have tells whether it
+serves (`2049`) or refuses (`1027`).
+
+| Row of the issue | Script | Log |
+|---|---|---|
+| 3.4 | `maP4.sh` (`m6`) | `logs/logs-MP4.log`; a first run on `036198df6`, `maP2.sh`, gave 5 of 24: `logs/logs-MP1-MP2.log` |
+| 4.1, the repeated command | `maP1.sh` | `logs/logs-MP1-MP2.log` |
+| 4.7, offline and online | `maP3.sh` | `logs/logs-MP3.log` |
+| 4.7, configuration reload | `maP8.sh` (`m6`) | `logs/final-4433/MP8-m6-s08.log` |
+| 4.8, `online` | `maP7.sh NODE "OFFSETS"` (`m6`) | 15 of 15 in the last second: one in `logs/logs-MP4.log` (the line "s03 online again, network map says MAINTENANCE"; the node's log has the command one second before the epoch event), one in `logs/logs-MP7-1.log` (`s07`, 14.9 s), four in `logs/logs-MP7-2.log` (`s06`), three each in `logs/logs-MP7-3.log`, `logs/final-4433/MP7-m6-s06.log`, `logs/final-4404/MP7-m6-s06.log`; 0 of 6 earlier in the epoch: `logs/logs-MP6.log`, `logs/logs-MP7-1.log` |
+| 4.8, `maintenance` | `maP9.sh NODE "OFFSETS"` (`m6`) | 8 of 9: `logs/logs-MP9-1.log` (2 of 3), `logs/final-4433/MP9-m6-s08.log`, `logs/final-4404/MP9-m6-s08.log` |
+| 4.9 | `maP10.sh NODE` (`m6`) | `logs/final-4433/MP10-m6-s06.log`, `logs/final-4404/MP10-m6-s06.log` |
+
+With the changes:
+
+| Pull request | Script | Log |
+|---|---|---|
+| #4433 | `maP3.sh`, `maP8.sh` | `logs/final-4433/MP3-4433-s03.log`, `logs/final-4433/MP8-4433-s08.log` |
+| #4404 | `maP1.sh`, `maP3.sh`, `maK.sh`, `maP7.sh`, `maP9.sh`, `maP10.sh` | `logs/final-4404/*-4404-*.log` (nodes `s03`, `s05`, `s07`; the `m6` nodes next to them ran at the same time) |
+| #4404, why the status is not just set in the command | `maP7.sh` | `logs/logs-MP7-2.log`, node `s07` (a build that sets the status when the command is given): 3 of 4 still end in MAINTENANCE |
+| #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
+
 Not quoted in the issue: the other lines of `maC.sh` (search, EC, objects
-with a copy on another node; `logs/logs-MC.log`), `maG.sh` (`set-status online` sent shortly
-before an epoch change; the node ended ONLINE in all four attempts,
-`logs/logs-MG.log`), `maN.sh` (number of EC parts per node while a node is
-stopped, `logs/logs-MN.log`).
+with a copy on another node; `logs/logs-MC.log`), `maG.sh` (`set-status online` sent
+up to 59 s after an epoch change of 60 s epochs; the node ended ONLINE in all
+four attempts, `logs/logs-MG.log`; `maP7.sh` sends it in the last second),
+`maN.sh` (number of EC parts per node while a node is stopped,
+`logs/logs-MN.log`).
 
 How to read the logs:
 
@@ -72,4 +100,5 @@ Scripts are started by a small wrapper that runs them inside a container
 that has `neofs-cli`, `jq`, `curl` and `docker`, with the rig directory at
 `/rig` and this directory at `/work`. The restarts in `maK.sh` are done by
 the wrapper between its steps (the binary inside the node's container is
-replaced and the container restarted).
+replaced and the container restarted). `maP8.sh` changes the node's
+configuration file on its host and sends SIGHUP.

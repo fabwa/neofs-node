@@ -1,0 +1,2 @@
+16:18:45 e=21582 MP6 start: version v0.59.0-m6; network map says ONLINE; node says ONLINE; epoch duration 15 blocks of 1s
+  round 1, set-status online 13.3 s after an epoch change (at 16:19:53., exit=0): in maintenance: network map MAINTENANCE, node MAINTENANCE | +1: network map ONLINE, node says ONLINE, served=4 refused(1027)=0 | +2: network map ONLINE, node says ONLINE, served=4 refused(1027)=0 | +3: network map ONLINE, node says ONLINE, served=4 refused(1027)=0

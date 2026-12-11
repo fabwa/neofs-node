@@ -1,0 +1,12 @@
+16:23:51. MP7 s06 start: version v0.59.0-m6; network map says ONLINE; node says ONLINE
+  s06: epoch change seen 16:24:44., set-status online sent 16:24:58. (returned 16:24:59.), next epoch change seen 16:25:00.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: ONLINE/ONLINE, ONLINE/ONLINE, ONLINE/ONLINE
+  s06: epoch change seen 16:26:36., set-status online sent 16:26:51. (returned 16:26:51.), next epoch change seen 16:26:52.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: ONLINE/ONLINE, ONLINE/ONLINE, ONLINE/ONLINE
+16:27:31. MP7 s06 done: network map says ONLINE; node says ONLINE
+16:23:51. MP7 s07 start: version v0.59.0-m6; network map says ONLINE; node says ONLINE
+  s07: epoch change seen 16:24:44., set-status online sent 16:24:58. (returned 16:24:58.), next epoch change seen 16:25:00.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: ONLINE/ONLINE, ONLINE/ONLINE, ONLINE/ONLINE
+  s07: epoch change seen 16:26:36., set-status online sent 16:26:51. (returned 16:26:51.), next epoch change seen 16:26:52.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: MAINTENANCE/MAINTENANCE, MAINTENANCE/MAINTENANCE, MAINTENANCE/MAINTENANCE
+16:28:17. MP7 s07 done: network map says ONLINE; node says ONLINE
+16:23:51. MP7 s08 start: version v0.59.0-m6; network map says ONLINE; node says ONLINE
+  s08: epoch change seen 16:24:44., set-status online sent 16:24:58. (returned 16:24:58.), next epoch change seen 16:25:00.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: ONLINE/ONLINE, ONLINE/ONLINE, ONLINE/ONLINE
+  s08: epoch change seen 16:26:36., set-status online sent 16:26:51. (returned 16:26:51.), next epoch change seen 16:26:52.; network map/node before: MAINTENANCE/MAINTENANCE; after 1, 2, 3 epoch changes: ONLINE/ONLINE, ONLINE/ONLINE, ONLINE/ONLINE
+16:27:31. MP7 s08 done: network map says ONLINE; node says ONLINE

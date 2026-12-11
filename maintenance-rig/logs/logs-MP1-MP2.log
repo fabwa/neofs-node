@@ -1,0 +1,30 @@
+15:44:52 e=21455 MP1 start
+  online: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  set-status maintenance: exit=0 Network status update request successfully sent. 
+  one epoch later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=0 refused(1027)=6 other=0
+15:45:27 e=21457 MP1 node restarted (same binary)
+  20 s after the restart: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  set-status maintenance again: exit=0 Network status update request successfully sent. 
+  right after the repeated command: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  two epochs later: network map says MAINTENANCE; node says MAINTENANCE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+  set-status online: exit=0 Network status update request successfully sent. 
+  two epochs later: network map says ONLINE; node says ONLINE; 6 objects asked on the node itself: served=6 refused(1027)=0 other=0
+15:46:42 e=21462 MP1 done
+
+15:46:48 e=21462 MP2 container 7GGwH2iTZG72bRAF1xH3VG6NzsfHcEWuXdZnrefEfLmn (REP 1 over s01..s04)
+15:47:00 e=21463 MP2 s03 in maintenance, network map says MAINTENANCE
+  PUT through s01 (container node): 24 of 24 stored; 5 of 24 on none of s01 s02 s04
+    GET through s02: 5 of 24 fail ( 5 Error: rpc error: read header: status: code = 1027 message = node is under maintenance ; 5 ;)
+    GET through s05: 5 of 24 fail ( 5 Error: rpc error: read header: status: code = 1027 message = node is under maintenance ; 5 ;)
+  PUT through s05 (outside node): 24 of 24 stored; 0 of 24 on none of s01 s02 s04
+    GET through s02: 8 of 24 fail ( 8 Error: rpc error: read header: status: code = 1027 message = node is under maintenance ; 8 ;)
+    GET through s05: 8 of 24 fail ( 8 Error: rpc error: read header: status: code = 1027 message = node is under maintenance ; 8 ;)
+15:48:33 e=21469 MP2 s03 online again, network map says ONLINE
+    objects stored through s01 during the maintenance: GET through s02: 0 of 24 fail
+15:48:43 e=21470 MP2 s03 stopped (docker stop), network map says ONLINE
+  PUT through s01 (container node): 24 of 24 stored; 0 of 24 on none of s01 s02 s04
+    GET through s02: 0 of 24 fail
+    GET through s05: 0 of 24 fail
+15:50:12 e=21475 MP2 s03 started again, network map says ONLINE; netmap ONLINE=8
+  container deleted
+15:50:13 e=21475 MP2 done
