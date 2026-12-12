@@ -18,7 +18,9 @@ import (
 //
 // The source copies are marked only after the object is known to exist on the
 // preferred shard. The operation therefore never removes the last local copy
-// when the destination cannot accept the object.
+// when the destination cannot accept the object. They are not marked if the
+// preferred shard is read-only: its copy leaves the node with the shard, e.g.
+// after an evacuation.
 //
 // It returns true if it copied the object to the preferred shard. It returns
 // false when the object was already there.
@@ -92,6 +94,10 @@ func (e *StorageEngine) OptimizeShardLocation(_ context.Context, addr oid.Addres
 				zap.String("source_shard", sourceShardID),
 				zap.String("target_shard", targetID))
 		}
+	}
+
+	if target.GetMode().ReadOnly() {
+		return moved, nil
 	}
 
 	for _, sourceID := range shardIDs {

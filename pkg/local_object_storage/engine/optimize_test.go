@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"testing"
+	"testing/synctest"
 	"time"
 
 	iec "github.com/nspcc-dev/neofs-node/internal/ec"
@@ -93,6 +94,34 @@ func TestStorageEngine_OptimizeShardLocation(t *testing.T) {
 		got, err := source.Get(addr, false)
 		require.NoError(t, err)
 		require.Equal(t, obj, got)
+	})
+
+	t.Run("keeps evacuated copy", func(t *testing.T) {
+		const gcInterval = time.Second
+
+		synctest.Test(t, func(t *testing.T) {
+			e := newEngine(t, shard.WithGCRemoverSleepInterval(gcInterval))
+			obj := generateObjectWithCID(cidtest.ID())
+			addr := obj.Address()
+			shards := e.sortedShards(addr.Object())
+			target, other := shards[0], shards[1]
+
+			require.NoError(t, target.Put(obj, nil))
+			require.NoError(t, target.SetMode(mode.ReadOnly))
+			count, err := e.Evacuate(context.Background(), []blobstor.ID{target.ID()}, false, nil)
+			require.NoError(t, err)
+			require.EqualValues(t, 1, count)
+
+			moved, err := e.OptimizeShardLocation(context.Background(), addr, addr.Object(), []string{target.ID().String(), other.ID().String()})
+			require.NoError(t, err)
+			require.False(t, moved)
+
+			time.Sleep(2 * gcInterval)
+
+			got, err := other.Get(addr, false)
+			require.NoError(t, err)
+			require.Equal(t, obj, got)
+		})
 	})
 
 	for _, tc := range []struct {

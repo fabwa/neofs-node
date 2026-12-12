@@ -17,6 +17,7 @@ Changelog for NeoFS Node
 - GET, HEAD and SEARCH handled by a node outside the container, and GET of EC objects, failed with "node is under maintenance" although other container nodes could serve the request (#4425)
 - SEARCH handled by a node outside the container returned an empty response without a status when no container node was available (#4425)
 - SN in maintenance refused tombstones and locks that a node outside the container sent to it for storage, so objects deleted through such a node could come back (#4426)
+- Policer removed the copies made by `neofs-cli control shards evacuate` when the evacuated shard was the preferred one of the object (#4435)
 
 ### Changed
 - Optimized EC PUT by reusing part hashes from encoding for payload checksums (#4393)
