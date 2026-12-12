@@ -1,0 +1,11 @@
+18:47:49 e=27351 d3E3.s08 node s08, container 3uBJxRjdzvAWRyapLwJkDkDRvMWyUjCY31TH2apLA93Z
+  control, no interruption (action after 6 s): upload ended after 26 s: [/work/d3E3.s08.fifo] Object successfully stored OID: <id> CID: <id> exit=0 
+    objects in the container before -> after: stored 0 -> 11, visible 0 -> 1
+  set-status maintenance (action after 6 s): upload ended after 20 s: Error: rpc error: copy data into object stream: status: code = 1027 message = node is under maintenance exit=1 
+    objects in the container before -> after: stored 11 -> 13, visible 1 -> 1
+  docker stop -t 60 (action after 6 s): upload ended after 27 s: [/work/d3E3.s08.fifo] Object successfully stored OID: <id> CID: <id> exit=0 
+    objects in the container before -> after: stored 13 -> 24, visible 1 -> 2
+  18:50:54 e=27352 s08 started again; netmap ONLINE=7
+    90 s later: stored 24, visible 2
+  container deleted
+18:52:26 e=27353 d3E3.s08 done

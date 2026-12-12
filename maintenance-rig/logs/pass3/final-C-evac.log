@@ -1,0 +1,25 @@
+20:15:45 e=27471 d3C.s07 node s07, container 7v6LhLXyvRbd7u56y94j4jCL8T6QQsWyCyta91zgJgp2
+  stored through s01: 57 of 60
+  objects on s07 per shard before:
+         16 A2ZbemzszNa2F7XikDciwW
+         18 ESC9RLqaaMWiKFwQVHAmv5
+  shard S=ESC9RLqaaMWiKFwQVHAmv5 (to be replaced) holds 18 of the objects, other shard O=A2ZbemzszNa2F7XikDciwW
+  20:16:45 e=27472 before: S only 18, S+O 0, O only 0, neither 0
+  set-mode read-only: Shard mode update request successfully sent.
+  evacuate: Objects moved: 1401 Shard has successfully been evacuated. 
+  20:17:27 e=27473 right after the evacuation: S only 0, S+O 18, O only 0, neither 0
+  20:18:51 e=27474 shard still read-only, step 1: S only 0, S+O 18, O only 0, neither 0
+  20:20:16 e=27476 shard still read-only, step 2: S only 0, S+O 18, O only 0, neither 0
+  20:21:41 e=27477 shard still read-only, step 3: S only 0, S+O 18, O only 0, neither 0
+  20:23:05 e=27478 shard still read-only, step 4: S only 0, S+O 18, O only 0, neither 0
+  20:24:30 e=27480 shard still read-only, step 5: S only 0, S+O 18, O only 0, neither 0
+  20:25:54 e=27481 shard still read-only, step 6: S only 0, S+O 18, O only 0, neither 0
+  20:27:20 e=27482 shard still read-only, step 7: S only 0, S+O 18, O only 0, neither 0
+  20:28:44 e=27484 shard still read-only, step 8: S only 0, S+O 18, O only 0, neither 0
+  20:30:09 e=27485 shard still read-only, step 9: S only 0, S+O 18, O only 0, neither 0
+  20:31:33 e=27487 shard still read-only, step 10: S only 0, S+O 18, O only 0, neither 0
+  node log since the evacuation: 'marked redundant local object copy' 0 lines, of them with this container 0
+  set-mode read-write: Shard mode update request successfully sent.
+  20:34:13 e=27489 shard read-write again: S only 0, S+O 18, O only 0, neither 0
+  container deleted
+20:34:15 e=27489 d3C.s07 done

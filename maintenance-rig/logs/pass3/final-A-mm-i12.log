@@ -1,0 +1,26 @@
+20:15:45 e=27471 d3A.mm container 5YXA1scn8DjFSY6C474tKu318UeJYLgUTuKhYAaxfLaA, epoch length 60 s
+  stored through s05: 59 of 60
+  classes: K1 (s04 primary, s03 first reserve) 9, K2 (s04 primary, s03 second reserve) 7, of 59
+  20:16:25 e=27472 all online: s03=ONLINE s04=ONLINE | two live copies: K1 0 of 9, K2 0 of 7
+  20:17:16 e=27473 s03 in maintenance: s03=MAINTENANCE s04=ONLINE | two live copies: K1 0 of 9, K2 0 of 7
+20:17:28 e=27473 d3A.mm s04 stopped
+  20:19:18 e=27475 s04 stopped, step 1: s03=MAINTENANCE s04=ONLINE | two live copies: K1 9 of 9, K2 7 of 7
+  20:21:17 e=27477 s04 stopped, step 2: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:23:16 e=27479 s04 stopped, step 3: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:25:15 e=27480 s04 stopped, step 4: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:27:14 e=27482 s04 stopped, step 5: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:29:15 e=27484 s04 stopped, step 6: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:31:14 e=27486 s04 stopped, step 7: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:33:13 e=27488 s04 stopped, step 8: s03=MAINTENANCE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  copies of K1 per node (s01 s02 s03 s04; H holds, - not found, M maintenance, E no answer):
+          9 HHME
+  copies of K2 per node:
+          7 HHME
+20:33:34 e=27489 d3A.mm s03 online again
+  20:35:24 e=27490 s03 online again, s04 still stopped, step 1: s03=ONLINE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:37:23 e=27492 s03 online again, s04 still stopped, step 2: s03=ONLINE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:39:22 e=27494 s03 online again, s04 still stopped, step 3: s03=ONLINE s04=absent | two live copies: K1 9 of 9, K2 7 of 7
+  20:41:43 e=27497 s04 started again: s03=ONLINE s04=ONLINE | two live copies: K1 0 of 9, K2 0 of 7
+20:41:52 e=27497 d3A.mm netmap ONLINE=8
+  container deleted
+20:41:53 e=27497 d3A.mm done

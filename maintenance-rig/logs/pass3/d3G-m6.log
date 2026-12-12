@@ -1,0 +1,41 @@
+18:18:35 e=27322 d3G.s07 node s07, container 7utoBizbAhsZbenTnnRzgDVpHKXKKtvSAbUJ7p66gvcS, 4 objects of 300 MiB each (maximum object size 64 MiB)
+  stored through s01: 4 of 4
+  18:19:09 e=27323 all online: network map says ONLINE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  18:20:10 e=27324 s07 in maintenance: network map says MAINTENANCE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 4 of 4 fail (2 exit=1 after 64 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;2 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 2 of 4 fail (1 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;1 exit=1 after 0 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 3 of 4 fail (2 exit=1 after 64 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;1 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+  18:20:33 e=27324 s07 in maintenance, second pass: network map says MAINTENANCE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 4 of 4 fail (2 exit=1 after 64 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;2 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 2 of 4 fail (1 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;1 exit=1 after 0 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 4 of 4 fail (2 exit=1 after 64 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;2 exit=1 after 128 MiB: Error: rpc error: copy payload: status: code = 1027 message = node is under maintenance ;)
+  18:22:17 e=27326 s07 stopped (docker stop): network map says ONLINE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  18:25:14 e=27329 s07 started again, network map says ONLINE; netmap ONLINE=7
+  container deleted
+18:25:15 e=27329 d3G.s07 done

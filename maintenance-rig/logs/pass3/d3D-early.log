@@ -1,0 +1,14 @@
+18:54:46 e=27354 d3D.early container 2Zep7REzaVxLdkFs33hJKkUBEvA2HiGZDWL4m2K7enPd, epoch length 180 s
+  stored through s05: 48 of 48
+  18:55:41 e=27354 all online: network map says ONLINE | objects of s03 with two live copies elsewhere: 0 of 24
+  18:57:43 e=27355 set-status maintenance sent
+  18:57:53 e=27355 before the stop: network map says ONLINE | objects of s03 with two live copies elsewhere: 0 of 24
+18:58:06 e=27355 d3D.early s03 switched off
+  18:59:01 e=27355 switched off: network map says ONLINE | objects of s03 with two live copies elsewhere: 24 of 24
+  19:00:09 e=27355 switched off: network map says ONLINE | objects of s03 with two live copies elsewhere: 24 of 24
+  19:01:12 e=27356 switched off: network map says MAINTENANCE | objects of s03 with two live copies elsewhere: 24 of 24
+  19:02:10 e=27356 one epoch change later: network map says MAINTENANCE | objects of s03 with two live copies elsewhere: 24 of 24
+  19:03:23 e=27356 another minute later: network map says MAINTENANCE | objects of s03 with two live copies elsewhere: 24 of 24
+  19:06:51 e=27358 s03 started and set online, network map says ONLINE; netmap ONLINE=7
+  container deleted
+19:06:52 e=27358 d3D.early done

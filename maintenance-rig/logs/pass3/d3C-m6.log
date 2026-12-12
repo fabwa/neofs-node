@@ -1,0 +1,26 @@
+17:49:23 e=27293 d3C.s07 node s07, container 9xeZLgg2Gwnu352JMqs5h9ZbK6AGXXPhVmHFSmeAQ1jJ
+  stored through s01: 60 of 60
+  objects on s07 per shard before:
+         19 A2ZbemzszNa2F7XikDciwW
+         14 ESC9RLqaaMWiKFwQVHAmv5
+  shard S=A2ZbemzszNa2F7XikDciwW (to be replaced) holds 19 of the objects, other shard O=ESC9RLqaaMWiKFwQVHAmv5
+  17:50:23 e=27294 before: S only 19, S+O 0, O only 0, neither 0
+  set-mode read-only: Shard mode update request successfully sent.
+  evacuate: Objects moved: 3267 Shard has successfully been evacuated. 
+  17:51:47 e=27296 right after the evacuation: S only 0, S+O 19, O only 0, neither 0
+  17:53:12 e=27297 shard still read-only, step 1: S only 19, S+O 0, O only 0, neither 0
+  17:54:38 e=27299 shard still read-only, step 2: S only 19, S+O 0, O only 0, neither 0
+  17:56:03 e=27300 shard still read-only, step 3: S only 19, S+O 0, O only 0, neither 0
+  17:57:28 e=27301 shard still read-only, step 4: S only 19, S+O 0, O only 0, neither 0
+  17:58:53 e=27303 shard still read-only, step 5: S only 19, S+O 0, O only 0, neither 0
+  18:00:18 e=27304 shard still read-only, step 6: S only 19, S+O 0, O only 0, neither 0
+  18:01:43 e=27306 shard still read-only, step 7: S only 19, S+O 0, O only 0, neither 0
+  18:03:09 e=27307 shard still read-only, step 8: S only 19, S+O 0, O only 0, neither 0
+  18:04:34 e=27308 shard still read-only, step 9: S only 19, S+O 0, O only 0, neither 0
+  18:05:59 e=27310 shard still read-only, step 10: S only 19, S+O 0, O only 0, neither 0
+  node log since the evacuation: 'marked redundant local object copy' 5335 lines, of them with this container 19
+    info	engine/optimize.go:110	marked redundant local object copy	{"object": "9xeZLgg2Gwnu352JMqs5h9ZbK6AGXXPhVmHFSmeAQ1jJ/BKDKKXG9tuSvWAASRngHEG7fkXxC4NyqiWWtdZNc65XT", "keeper_shard": "A2ZbemzszNa2F7XikDciwW", "redundant_shard": "ESC9RLqaaMWiKFwQVHAmv5"}
+    info	engine/optimize.go:110	marked redundant local object copy	{"object": "9xeZLgg2Gwnu352JMqs5h9ZbK6AGXXPhVmHFSmeAQ1jJ/83em7bo9w6EqAqMwzorJR6wdFUrgchjSqXMCPGXwGV9c", "keeper_shard": "A2ZbemzszNa2F7XikDciwW", "redundant_shard": "ESC9RLqaaMWiKFwQVHAmv5"}
+  set-mode read-write: Shard mode update request successfully sent.
+  18:08:39 e=27312 shard read-write again: S only 19, S+O 0, O only 0, neither 0
+18:08:39 e=27312 d3C.s07 done

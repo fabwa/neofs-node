@@ -58,6 +58,13 @@ serves (`2049`) or refuses (`1027`).
 | 4.8, `online` | `maP7.sh NODE "OFFSETS"` (`m6`) | 15 of 15 in the last second: one in `logs/logs-MP4.log` (the line "s03 online again, network map says MAINTENANCE"; the node's log has the command one second before the epoch event), one in `logs/logs-MP7-1.log` (`s07`, 14.9 s), four in `logs/logs-MP7-2.log` (`s06`), three each in `logs/logs-MP7-3.log`, `logs/final-4433/MP7-m6-s06.log`, `logs/final-4404/MP7-m6-s06.log`; 0 of 6 earlier in the epoch: `logs/logs-MP6.log`, `logs/logs-MP7-1.log` |
 | 4.8, `maintenance` | `maP9.sh NODE "OFFSETS"` (`m6`) | 8 of 9: `logs/logs-MP9-1.log` (2 of 3), `logs/final-4433/MP9-m6-s08.log`, `logs/final-4404/MP9-m6-s08.log` |
 | 4.9 | `maP10.sh NODE` (`m6`) | `logs/final-4433/MP10-m6-s06.log`, `logs/final-4404/MP10-m6-s06.log` |
+| 1.12 | `d3G.sh` (`m6`) | `logs/pass3/d3G-m6.log` |
+| 1.13 | `d3E3.sh` (`m6`) | `logs/pass3/d3E3-m6.log` |
+| 4.10 | `d3B.sh`, `d3B2.sh` (`m6`) | `logs/pass3/d3B-m6.log`; with the candidate record (`neofs-adm fschain netmap-candidates`) and the restart after the epoch change: `logs/pass3/d3B2-m6.log`; with #4404: `logs/pass3/d3B-4404.log` |
+| 4.11 | `d3H.sh` (`m6`) | `logs/pass3/d3H-m6.log` (the second case ran while the epoch was 180 s) |
+| 5.1 | `d3A.sh mm`, `d3A.sh ctl` (`m6`) | `logs/pass3/d3A-mm.log`, `logs/pass3/d3A-ctl.log`; K1 are the objects with `s03` as the first reserve node, K2 with `s03` as the second one |
+| 5.2 | `d3D.sh early`, `d3D.sh late` (`m6`, epochs of 180 s) | `logs/pass3/d3D-early.log`, `logs/pass3/d3D-late.log` |
+| 6.1 | `d3F.sh` (`m6`) | `logs/pass3/d3F-m6.log`; X1 is `REP 2 CBF 1 SELECT 4`, X2 `EC 3/1 CBF 1 SELECT 4`, Y `REP 2 CBF 2 SELECT 2` |
 
 With the changes:
 
@@ -66,6 +73,9 @@ With the changes:
 | #4433 | `maP3.sh`, `maP8.sh` | `logs/final-4433/MP3-4433-s03.log`, `logs/final-4433/MP8-4433-s08.log` |
 | #4404 | `maP1.sh`, `maP3.sh`, `maK.sh`, `maP7.sh`, `maP9.sh`, `maP10.sh` | `logs/final-4404/*-4404-*.log` (nodes `s03`, `s05`, `s07`; the `m6` nodes next to them ran at the same time) |
 | #4404, why the status is not just set in the command | `maP7.sh` | `logs/logs-MP7-2.log`, node `s07` (a build that sets the status when the command is given): 3 of 4 still end in MAINTENANCE |
+| item 12 | `d3A.sh mm` | `logs/pass3/final-A-mm-i12.log` |
+| item 13 | `d3G.sh` | `logs/pass3/final-G-i13.log` |
+| evacuation of a shard (separate issue) | `d3C.sh` | `logs/pass3/d3C-m6.log`; with the fix: `logs/pass3/final-C-evac.log` |
 | #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
 
 Not quoted in the issue: the other lines of `maC.sh` (search, EC, objects

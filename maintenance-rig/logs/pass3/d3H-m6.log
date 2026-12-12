@@ -1,0 +1,33 @@
+18:42:09 e=27345 d3H.s07 node s07, epoch length 60 s
+case 1: online -> offline -> online, 4 s apart
+  18:42:31 e=27346 before: candidate record ONLINE (last active: 27346) | network map ONLINE | healthcheck ONLINE
+  18:42:32 e=27346 set-status offline: Network status update request successfully sent. 
+  18:42:36 e=27346 set-status online: Network status update request successfully sent. 
+  18:42:39 e=27346 after both commands: candidate record absent | network map ONLINE | healthcheck ONLINE
+  18:43:36 e=27347 epoch +1: candidate record absent | network map absent | healthcheck OFFLINE
+  18:44:38 e=27348 epoch +2: candidate record absent | network map absent | healthcheck OFFLINE
+  18:45:40 e=27349 epoch +3: candidate record absent | network map absent | healthcheck OFFLINE
+  18:46:36 e=27350 epoch +4: candidate record absent | network map absent | healthcheck OFFLINE
+  18:47:38 e=27351 epoch +5: candidate record absent | network map absent | healthcheck OFFLINE
+  18:48:40 e=27352 epoch +6: candidate record absent | network map absent | healthcheck OFFLINE
+  18:48:41 e=27352 set-status online: Network status update request successfully sent. 
+  18:54:45 e=27354 after one more set-status online and two epochs: candidate record ONLINE (last active: 27354) | network map ONLINE | healthcheck ONLINE
+case 2: maintenance -> offline -> maintenance, 4 s apart
+  18:54:46 e=27354 set-status maintenance: Network status update request successfully sent. 
+  18:57:43 e=27355 in maintenance: candidate record MAINTENANCE (last active: 27355) | network map MAINTENANCE | healthcheck MAINTENANCE
+  19:00:42 e=27356 set-status offline: Network status update request successfully sent. 
+  19:00:47 e=27356 set-status maintenance: Network status update request successfully sent. 
+  19:00:50 e=27356 after both commands: candidate record absent | network map MAINTENANCE | healthcheck MAINTENANCE
+  19:03:48 e=27357 epoch +1: candidate record absent | network map absent | healthcheck OFFLINE
+  19:06:50 e=27358 epoch +2: candidate record absent | network map absent | healthcheck OFFLINE
+  19:09:48 e=27359 epoch +3: candidate record absent | network map absent | healthcheck OFFLINE
+  19:12:51 e=27360 epoch +4: candidate record absent | network map absent | healthcheck OFFLINE
+  19:15:54 e=27361 epoch +5: candidate record absent | network map absent | healthcheck OFFLINE
+  19:18:51 e=27362 epoch +6: candidate record absent | network map absent | healthcheck OFFLINE
+clean up
+  19:18:52 e=27362 set-status online: Network status update request successfully sent. 
+  19:21:55 e=27363 set-status maintenance: Network status update request successfully sent. 
+  19:24:57 e=27364 set-status online: Network status update request successfully sent. 
+  19:25:14 e=27365 set-status online: Network status update request successfully sent. 
+  19:25:25 e=27366 end: candidate record ONLINE (last active: 27366) | network map ONLINE | healthcheck ONLINE
+19:25:25 e=27366 d3H.s07 done

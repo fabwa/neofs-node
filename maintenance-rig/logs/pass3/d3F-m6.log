@@ -1,0 +1,44 @@
+18:30:51 e=27334 d3F.s03 node s03 of group (s01 s02 s03 s04), entry nodes: s01 (container node), s05 (outside); containers X1=2JcgC1RtNBRMQsgeEnEQBDPfnJWjdKtrEQHSsUVnMuh3 X2=5p1VCe5aETQGbQhvxWaP1XKtfE2mse5Tts9hLR3Eac44 Y=EcE6gvWakLbddbkoM7r449PtVSSFZNpKB1dBG9NBHQfh
+  X1: stored 12 of 12
+  X2: stored 12 of 12
+  Y: stored 12 of 12
+  18:31:02 e=27334 all online: network map says ONLINE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:32:26 e=27336 s03 in maintenance, running: network map says MAINTENANCE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+18:32:48 e=27336 d3F.s03 s03 switched off
+  18:33:23 e=27337 switched off, epoch +1: network map says MAINTENANCE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 2 of 2 fail (2 [/work/d3F.s03.tmp] Object partially (incomplete status) stored OID: <id> CID: <id> ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:34:24 e=27338 switched off, epoch +2: network map says MAINTENANCE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 2 of 2 fail (2 [/work/d3F.s03.tmp] Object partially (incomplete status) stored OID: <id> CID: <id> ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:35:25 e=27339 switched off, epoch +3: network map says MAINTENANCE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 2 of 2 fail (2 [/work/d3F.s03.tmp] Object partially (incomplete status) stored OID: <id> CID: <id> ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:36:26 e=27340 switched off, epoch +4: network map says absent
+    X1: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    X2: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:37:27 e=27341 switched off, epoch +5: network map says absent
+    X1: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    X2: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:38:27 e=27342 switched off, epoch +6: network map says absent
+    X1: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    X2: GET via s01 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); GET via s05 12 of 12 fail (12 Error: rpc error: read header: status: code = 1024 message = not enough nodes to SELECT from ;12 ;); PUT via s01 2 of 2 fail (2 Error: rpc error: finish object stream: status: code = 1024 message = not enough nodes to SELECT from ;2 ;)
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+  18:40:30 e=27344 s03 started again: network map says ONLINE
+    X1: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    X2: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+    Y: GET via s01 0 of 12 fail; GET via s05 0 of 12 fail; PUT via s01 0 of 2 fail
+18:40:51 e=27344 d3F.s03 netmap ONLINE=8
+  containers deleted
+18:40:54 e=27344 d3F.s03 done

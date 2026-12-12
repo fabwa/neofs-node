@@ -1,0 +1,41 @@
+20:34:22 e=27489 d3G.s07 node s07, container HoqWknbJqLdyQb9KiXToobwwHsJqoSTVVLJbLNcCVWUk, 4 objects of 300 MiB each (maximum object size 64 MiB)
+  stored through s01: 4 of 4
+  20:34:56 e=27490 all online: network map says ONLINE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  20:35:37 e=27491 s07 in maintenance: network map says MAINTENANCE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  20:36:02 e=27491 s07 in maintenance, second pass: network map says MAINTENANCE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  20:37:45 e=27493 s07 stopped (docker stop): network map says ONLINE
+    via s05, full: 0 of 4 fail
+    via s05, payload only: 0 of 4 fail
+    via s06, full: 0 of 4 fail
+    via s06, payload only: 0 of 4 fail
+    via s08, full: 0 of 4 fail
+    via s08, payload only: 0 of 4 fail
+    via s01, full: 0 of 4 fail
+    via s01, payload only: 0 of 4 fail
+  20:40:42 e=27496 s07 started again, network map says ONLINE; netmap ONLINE=8
+  container deleted
+20:40:43 e=27496 d3G.s07 done

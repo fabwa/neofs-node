@@ -1,0 +1,22 @@
+17:43:32 e=27288 d3A.ctl container 2Uot9yTUWvK9HBnUHzJApmSSjEyEfE1jJJxhGyyaNsAz, epoch length 60 s
+  stored through s05: 60 of 60
+  classes: K1 (s04 primary, s03 first reserve) 13, K2 (s04 primary, s03 second reserve) 7, of 60
+  17:44:12 e=27288 all online: s03=ONLINE s04=ONLINE | two live copies: K1 0 of 13, K2 0 of 7
+17:44:24 e=27288 d3A.ctl s04 stopped
+  17:46:14 e=27290 s04 stopped, step 1: s03=ONLINE s04=ONLINE | two live copies: K1 13 of 13, K2 7 of 7
+  17:48:18 e=27292 s04 stopped, step 2: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  17:50:20 e=27294 s04 stopped, step 3: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  17:52:24 e=27296 s04 stopped, step 4: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  17:54:27 e=27298 s04 stopped, step 5: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  17:56:31 e=27300 s04 stopped, step 6: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  17:58:34 e=27302 s04 stopped, step 7: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  18:00:36 e=27304 s04 stopped, step 8: s03=ONLINE s04=absent | two live copies: K1 13 of 13, K2 7 of 7
+  copies of K1 per node (s01 s02 s03 s04; H holds, - not found, M maintenance, E no answer):
+          3 -HHE
+         10 H-HE
+  copies of K2 per node:
+          7 HH-E
+  18:02:54 e=27307 s04 started again: s03=ONLINE s04=ONLINE | two live copies: K1 0 of 13, K2 0 of 7
+18:03:07 e=27307 d3A.ctl netmap ONLINE=8
+  container deleted
+18:03:09 e=27307 d3A.ctl done
