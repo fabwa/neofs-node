@@ -241,7 +241,8 @@ func (c *clientWrapper) get(exec *execCtx, key *ecdsa.PrivateKey) (*object.Objec
 	id := addr.Object()
 
 	opts := objectGetOptions(exec)
-	if exec.payloadOnly && !exec.hasPayloadRange() && !exec.recheckEACL {
+	payloadOnly := exec.payloadOnly && !exec.hasPayloadRange() && !exec.recheckEACL
+	if payloadOnly {
 		opts.MarkPayloadOnly()
 	}
 
@@ -249,6 +250,32 @@ func (c *clientWrapper) get(exec *execCtx, key *ecdsa.PrivateKey) (*object.Objec
 	if err != nil {
 		return nil, nil, fmt.Errorf("init object reader: %w", err)
 	}
+
+	if payloadOnly && exec.collectOnly {
+		// The stream is kept for later reading. Without the header, the first
+		// response is not read when the stream is opened, so a failure of the
+		// node shows on the first read only: read the first byte to get it.
+		b := []byte{0}
+		n, err := io.ReadFull(rdr, b)
+		if err != nil && !errors.Is(err, io.EOF) {
+			_ = rdr.Close()
+			return nil, nil, fmt.Errorf("read payload: %w", err)
+		}
+
+		var r io.Reader = bytes.NewReader(b[:n])
+		if err == nil {
+			r = io.MultiReader(r, rdr)
+		}
+
+		return &hdr, struct {
+			io.Reader
+			io.Closer
+		}{
+			Reader: r,
+			Closer: rdr,
+		}, nil
+	}
+
 	return &hdr, rdr, nil
 }
 

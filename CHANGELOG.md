@@ -17,6 +17,7 @@ Changelog for NeoFS Node
 - GET, HEAD and SEARCH handled by a node outside the container, and GET of EC objects, failed with "node is under maintenance" although other container nodes could serve the request (#4425)
 - SEARCH handled by a node outside the container returned an empty response without a status when no container node was available (#4425)
 - SN in maintenance refused tombstones and locks that a node outside the container sent to it for storage, so objects deleted through such a node could come back (#4426)
+- Payload-only GET of a split object failed with "node is under maintenance" or "object not found" although another container node had the requested part (#4412)
 
 ### Changed
 - Optimized EC PUT by reusing part hashes from encoding for payload checksums (#4393)
