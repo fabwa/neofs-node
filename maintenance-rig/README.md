@@ -79,6 +79,8 @@ With the changes:
 | item 12 | `d3A.sh mm` | `logs/pass3/final-A-mm-i12.log` |
 | item 13 | `d3G.sh` | `logs/pass3/final-G-i13.log` |
 | evacuation of a shard (separate issue) | `d3C.sh` | `logs/pass3/d3C-m6.log`; with the fix: `logs/pass3/final-C-evac.log` |
+| S3 gateway: bucket with objects deleted, DELETE answered 204 (neofs-s3-gw issue) | `d3S.sh`, `d3S2.sh` | `logs/pass4/d3S-m6.log`, `logs/pass4/d3S2-m6.log`; what the gateway logged for the `REP 2` case of `d3S2.sh`: `logs/pass4/d3S2-gateway.log` (addresses replaced by node names) |
+| S3 gateway: AbortMultipartUpload (neofs-s3-gw issue) | `d3M2.sh` | `logs/pass4/d3M2-m6.log` |
 | #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
 
 Not quoted in the issue: the other lines of `maC.sh` (search, EC, objects
@@ -87,6 +89,11 @@ up to 59 s after an epoch change of 60 s epochs; the node ended ONLINE in all
 four attempts, `logs/logs-MG.log`; `maP7.sh` sends it in the last second),
 `maN.sh` (number of EC parts per node while a node is stopped,
 `logs/logs-MN.log`).
+
+The scripts `d3S.sh`, `d3S2.sh` and `d3M2.sh` take their S3 credentials from a file
+`d3/s3creds.sh` (`AK=...`, `SK=...`, issued with `neofs-s3-authmate issue-secret`
+for the user wallet) and go through the first gateway; `rep1` is a location
+constraint for `REP 1` in the gateway configuration.
 
 How to read the logs:
 

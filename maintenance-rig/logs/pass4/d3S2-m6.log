@@ -1,0 +1,24 @@
+22:27:04 e=27697 d3S2 gateway s3gw01:8080, netmap ONLINE=8
+a. REP 1, the holder stopped
+  create: 200
+  put k: 200
+  container 4Qsq3MXGvtLE6bc9RQphWSsNphfpCc2bqQG6hw54HH3S, object Bm9W3rbSafzUpkeweiqBK4BHB69ngteeZMb7M2xCiqbY, held by s07
+  all online: DELETE bucket -> 409 (BucketNotEmpty)
+  22:27:21 e=27697 s07 stopped, network map says ONLINE
+  list objects -> 200, 0 keys (500 answers before: 0)
+  DELETE bucket -> 204 () (500 answers before: 0)
+  container in NeoFS afterwards: Error: rpc error: status: code = 3072 message = container not found
+  22:29:54 e=27700 s07 started again, network map says ONLINE; netmap ONLINE=8
+b. REP 2 (the gateway's default policy), one holder in maintenance, the other one stopped
+  create: 200
+  put k: 200
+  container GPnXFrTrFhnjQsSDBbAQK4J5xW64zPMC6u1tALbBEq16 (placement policy: REP 2 ), object J1M4hqca1wRgN8sjAcFfQR9hAN4sDqdNLBckr2JaVqgL, held by s04 s06 
+  all online: DELETE bucket -> 409 (BucketNotEmpty)
+  22:30:58 e=27701 s04 in maintenance, network map says MAINTENANCE
+  with only s04 in maintenance: DELETE bucket -> 409 (BucketNotEmpty) (500 answers before: 1)
+  22:31:05 e=27701 s06 stopped as well, network map says ONLINE
+  list objects -> 200, 0 keys (500 answers before: 0)
+  DELETE bucket -> 409 (BucketNotEmpty) (500 answers before: 5)
+  container in NeoFS afterwards: container ID: GPnXFrTrFhnjQsSDBbAQK4J5xW64zPMC6u1tALbBEq16
+  22:32:57 e=27703 s06 started, s04 online again; netmap ONLINE=8
+22:32:57 e=27703 d3S2 done

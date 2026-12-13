@@ -1,0 +1,15 @@
+22:50:09 e=27720 d3M2 gateway, netmap ONLINE=8
+  create: 200
+  container GfE5Yxa4jXYBF9ksWcu4bBdtZ7zijcLWQiVTbKd71BSz, its nodes: s01 s02 s03 s05 s06 s07 
+  uploads created with one part each: 120; ListMultipartUploads -> 200, 120 listed
+  all online, 20 aborts -> answers: 204 x20  
+    ListMultipartUploads -> 200; of the 20 still listed: 0
+  22:51:17 e=27721 s02 in maintenance, network map says MAINTENANCE
+  s02 in maintenance, 100 aborts -> answers: 204 x70  500 x30  
+  22:52:19 e=27722 s02 online again, network map says ONLINE; netmap ONLINE=8
+  ListMultipartUploads -> 200, 42 listed
+    of the 70 uploads answered 204: still listed 12
+    of the 30 uploads answered 500: still listed 30
+    of the 58 uploads answered 204 and not listed any more: part object still in the container for 6
+    for comparison, of the 20 aborted with all nodes online: part object still in the container for 0
+22:52:40 e=27722 d3M2 done

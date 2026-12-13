@@ -1,0 +1,44 @@
+21:44:36 e=27655 d3S gateway s3gw01:8080, netmap ONLINE=8
+1a. DeleteBucket of a bucket that has one object (REP 1)
+  create: 200
+  put k: 200
+  container 3q7zjpBqpxVKRhY7Xe2CUgaZ72xaMGM8wLctK2dHTzRr, object 3UHc67TfdVVHhhh7WkDWZRXKM4VAeaQ8A5F7qK8xfXBM, held by s06
+  all online: DELETE bucket -> 409 (BucketNotEmpty)
+  21:45:10 e=27656 s06 in maintenance, network map says MAINTENANCE
+  list objects -> 200, 0 keys (500 answers before: 0)
+  DELETE bucket -> 204 () (500 answers before: 0)
+  HEAD bucket -> 404
+  container in NeoFS: Error: rpc error: status: code = 3072 message = container not found
+  21:46:08 e=27657 s06 online again, network map says ONLINE
+  21:46:08 object on s06 (HEAD with TTL 1): -   [H holds, - not found]
+  21:46:53 object on s06 (HEAD with TTL 1): -   [H holds, - not found]
+  21:47:38 object on s06 (HEAD with TTL 1): -   [H holds, - not found]
+  21:48:24 object on s06 (HEAD with TTL 1): -   [H holds, - not found]
+1b. DELETE of an object (REP 1)
+  create: 200
+  put k: 200
+  container 4FEKfsU94nsWjiXxVbXXzjrJDFQCcMazXrYaBk2stX2r, object 7ByrpgbPZBZ9CHW6jtuNTnyeNony6rBvDBnZA5mKi6uP, held by s01
+  21:50:12 e=27661 s01 in maintenance, network map says MAINTENANCE
+  DELETE k -> 204 (500 answers before: 0)
+  tombstones in the container (search through s01): 0
+  21:51:15 e=27662 s01 online again, network map says ONLINE
+  after the maintenance: GET k -> 200, 2048 bytes; object on s01: H
+1c. GET of a key with two versions (REP 1, versioning enabled)
+  create: 200
+  enable versioning: 200
+  put version-1: object BUt94QKX4VachC1bXG5TUdtuhsWm7iDAY6mHeYwyG495 on s03
+  put version-2: object JDKXoAMXGi8BhEfT24rZgCDhzRArzgZG5ydQByfrRQCC on s04
+  all online: GET k -> 200, body 'version-2'
+  21:52:18 e=27663 s04 in maintenance, network map says MAINTENANCE
+  GET k -> 200, body 'version-1' (newest is version-2) (500 answers before: 1)
+  21:53:16 e=27664 s04 online again, network map says ONLINE
+  after the maintenance: GET k -> 200, body 'version-2'
+2. AbortMultipartUpload (default policy REP 2)
+  create: 200
+  uploads created with one part each: 24; list -> 200, 24 uploads listed
+  all online, abort of 4 -> statuses: 204 x4  ; answered 204 and still listed: 0
+  21:54:16 e=27665 s02 in maintenance, network map says MAINTENANCE
+  s02 in maintenance, abort of 20 -> statuses: 204 x14  500 x6  ; answered 204 and still listed: 0
+  21:55:17 e=27666 s02 online again, network map says ONLINE
+  after the maintenance: list -> 200, 6 uploads listed
+21:55:18 e=27666 d3S done
