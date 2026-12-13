@@ -65,6 +65,9 @@ serves (`2049`) or refuses (`1027`).
 | 5.1 | `d3A.sh mm`, `d3A.sh ctl` (`m6`) | `logs/pass3/d3A-mm.log`, `logs/pass3/d3A-ctl.log`; K1 are the objects with `s03` as the first reserve node, K2 with `s03` as the second one |
 | 5.2 | `d3D.sh early`, `d3D.sh late` (`m6`, epochs of 180 s) | `logs/pass3/d3D-early.log`, `logs/pass3/d3D-late.log` |
 | 6.1 | `d3F.sh` (`m6`) | `logs/pass3/d3F-m6.log`; X1 is `REP 2 CBF 1 SELECT 4`, X2 `EC 3/1 CBF 1 SELECT 4`, Y `REP 2 CBF 2 SELECT 2` |
+| 2.4 | `d3I3.sh 7 s07`, `d3I3.sh 2 s03` (`m6`) | `logs/pass4/d3I3-long.log`, `logs/pass4/d3I3-short.log`; "live", "removed", "gone" are what `neofs-cli control object status` says on the node for the 16 objects |
+| 4.12 | `d3N.sh` (`m6`) | `logs/pass4/d3N-m6.log` |
+| 4.13 | `d3J.sh s06` (`m6`) | `logs/pass4/d3J-m6.log`; with #4433: `logs/pass4/d3J-4433.log` |
 
 With the changes:
 

@@ -1,0 +1,19 @@
+22:35:22 e=27705 d3I3.2.s03 container 61nokUE1Qp3qnSciDZPvheiKvvMP8p7mFkDixwRj5CRe over s01 s02 s03 s04, node s03, outside node s05, maintenance of 2 epochs after the deletes
+  stored through s05: 43 of 44
+  objects with a copy on s03 used below: 16
+  before: on s03: live=16 removed=0 gone=0
+22:37:02 e=27707 d3I3.2.s03 s03 in maintenance, network map says MAINTENANCE
+  shards of s03: read-only read-only 
+  DELETE of the 16 objects through s05: acked=16 failed=0
+  tombstones stored on each of s01 s02 s04 (HEAD, TTL 1): 16 of 16
+  22:37:23 shards of s03 writable again 20 s after the first delete: read-write read-write 
+  22:38:19 e=27708 in maintenance, epoch +1: network map MAINTENANCE; on s03: live=16 removed=0 gone=0; tombstones on each of the others: 16 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  22:39:19 e=27709 in maintenance, epoch +2: network map MAINTENANCE; on s03: live=16 removed=0 gone=0; tombstones on each of the others: 16 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+22:40:05 e=27710 d3I3.2.s03 s03 online again, network map says ONLINE; 182 s after the first delete
+  22:40:15 e=27710 online, epoch +0: on s03: live=0 removed=0 gone=16; s03 itself: 0 served, 16 'already removed', 0 not found; client through s05: 0 served, 16 'already removed', 0 not found; tombstones on each of the others: 16 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  22:41:13 e=27711 online, epoch +1: on s03: live=0 removed=0 gone=16; s03 itself: 0 served, 16 'already removed', 0 not found; client through s05: 0 served, 16 'already removed', 0 not found; tombstones on each of the others: 16 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  22:42:11 e=27712 online, epoch +2: on s03: live=0 removed=0 gone=16; s03 itself: 0 served, 16 'already removed', 0 not found; client through s05: 0 served, 16 'already removed', 0 not found; tombstones on each of the others: 16 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  22:43:14 e=27713 online, epoch +3: on s03: live=0 removed=0 gone=16; s03 itself: 0 served, 0 'already removed', 16 not found; client through s05: 0 served, 0 'already removed', 16 not found; tombstones on each of the others: 0 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  22:44:15 e=27714 online, epoch +4: on s03: live=0 removed=0 gone=16; s03 itself: 0 served, 0 'already removed', 16 not found; client through s05: 0 served, 0 'already removed', 16 not found; tombstones on each of the others: 0 of 16; copies there: s01: live=0 removed=0 gone=16; s02: live=0 removed=0 gone=16; s04: live=0 removed=0 gone=16;
+  container deleted
+22:44:54 e=27714 d3I3.2.s03 done

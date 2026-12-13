@@ -1,0 +1,10 @@
+22:52:50 e=27722 d3N.s03 container CVR11waVS6rkxHyBDDzeVLD5teGas8CNMkoBdiEdKH9F, node s03
+  objects with a copy on s03: 14
+  all online: 14 HEAD: 14 served, 0 answered 'node is under maintenance'; 14 GET: 14 served, 0 answered 'node is under maintenance'
+    counters of s03 in that time: neofs_node_object_get_req_count +14  neofs_node_object_get_req_count_success +14  neofs_node_object_head_req_count +277  neofs_node_object_head_req_count_success +277  
+  22:54:22 e=27724 s03 in maintenance, network map says MAINTENANCE; healthcheck: Network status: MAINTENANCE Health status: READY 
+  in maintenance: 14 HEAD: 0 served, 14 answered 'node is under maintenance'; 14 GET: 0 served, 14 answered 'node is under maintenance'
+    counters of s03 in that time: neofs_node_object_get_req_count +14  neofs_node_object_get_req_count_success +14  neofs_node_object_head_req_count +14  neofs_node_object_head_req_count_success +14  
+  22:55:21 e=27725 s03 online again, network map says ONLINE
+  container deleted
+22:55:22 e=27725 d3N.s03 done

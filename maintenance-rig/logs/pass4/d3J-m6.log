@@ -1,0 +1,15 @@
+21:22:37 e=27632 d3J.s06 node s06 (Version: v0.58.1-m6d3 ), container 64Tdfsbt3tXpTJHKkNaG7P6ZZ6XpEiM2F3nbuvPQ6YaC
+  21:22:37 e=27632 start: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 5 of 5
+  21:23:17 e=27633 in maintenance: candidate record MAINTENANCE | network map MAINTENANCE | healthcheck MAINTENANCE | serves 0 of 5
+  21:23:19 e=27633 neofs-adm fschain remove-nodes: Waiting for transactions to persist...
+  21:23:29 e=27634 after the removal: candidate record ONLINE | network map absent | healthcheck OFFLINE | serves 0 of 5
+  21:24:34 e=27635 epoch +1: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 0 of 5
+  21:25:34 e=27636 epoch +2: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 0 of 5
+  21:26:34 e=27637 epoch +3: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 0 of 5
+  21:27:39 e=27638 epoch +4: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 0 of 5
+  21:28:40 e=27639 epoch +5: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 0 of 5
+    node log:       1 send heartbeat tx	{"error": "incorrect current network map status: OFFLINE"};
+clean up
+  21:31:39 e=27642 end: candidate record ONLINE | network map ONLINE | healthcheck ONLINE | serves 5 of 5
+  container deleted
+21:31:43 e=27642 d3J.s06 done
