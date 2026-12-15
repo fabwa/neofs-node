@@ -1,0 +1,23 @@
+07:56:37 e=40519 d3B2.s07 node s07 (Version: v0.58.1-m6c1 ), restart 8 s after the command
+  07:57:10 e=40520 round 1, before: candidate record ONLINE (last active: 40520) | network map ONLINE | node: healthcheck ONLINE, netmap nodeinfo online
+  07:57:10 e=40520 set-status maintenance: Network status update request successfully sent. 
+  07:57:11 e=40520 after the command: candidate record MAINTENANCE (last active: 40520) | network map ONLINE | node: healthcheck MAINTENANCE, netmap nodeinfo online
+  07:57:28 e=40520 after the restart: candidate record MAINTENANCE (last active: 40520) | network map ONLINE | node: healthcheck MAINTENANCE, netmap nodeinfo online
+    node log after the restart: map contains this node, sending heartbeat;
+  07:58:18 e=40521 epoch +1: candidate record MAINTENANCE (last active: 40521) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  07:59:17 e=40522 epoch +2: candidate record MAINTENANCE (last active: 40522) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:00:10 e=40523 round 2, before: candidate record MAINTENANCE (last active: 40523) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:00:11 e=40523 set-status maintenance: Network status update request successfully sent. 
+  08:00:12 e=40523 after the command: candidate record MAINTENANCE (last active: 40523) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:00:29 e=40523 after the restart: candidate record MAINTENANCE (last active: 40523) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+    node log after the restart: map contains this node, sending heartbeat;
+  08:01:19 e=40524 epoch +1: candidate record MAINTENANCE (last active: 40524) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:02:23 e=40525 epoch +2: candidate record MAINTENANCE (last active: 40525) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+control: the same command, restart only after the network map shows MAINTENANCE
+  08:04:24 e=40527 after the command and one epoch change: candidate record MAINTENANCE (last active: 40527) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:04:39 e=40527 after the restart: candidate record MAINTENANCE (last active: 40527) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:05:23 e=40528 epoch +1: candidate record MAINTENANCE (last active: 40528) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+  08:06:27 e=40529 epoch +2: candidate record MAINTENANCE (last active: 40529) | network map MAINTENANCE | node: healthcheck MAINTENANCE, netmap nodeinfo maintenance
+clean up
+  08:09:28 e=40532 end: candidate record ONLINE (last active: 40532) | network map ONLINE | node: healthcheck ONLINE, netmap nodeinfo online
+08:09:28 e=40532 d3B2.s07 done

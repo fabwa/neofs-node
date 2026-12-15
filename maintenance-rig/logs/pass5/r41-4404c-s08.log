@@ -1,0 +1,11 @@
+08:13:56 e=40538 r41.s08 node s08 (Version: v0.58.1-m6c1 )
+  08:13:56 e=40538 start: network map ONLINE, healthcheck ONLINE, requests on the node: serves
+  08:13:57 e=40538 set-status maintenance: Network status update request successfully sent. 
+  08:14:32 e=40540 in maintenance, the network map shows it: network map MAINTENANCE, healthcheck MAINTENANCE, requests on the node: refuses
+  08:14:44 e=40541 after the restart: network map MAINTENANCE, healthcheck MAINTENANCE, requests on the node: refuses
+  08:14:45 e=40541 set-status maintenance: Network status update request successfully sent. 
+  08:14:47 e=40541 after the command was repeated: network map MAINTENANCE, healthcheck MAINTENANCE, requests on the node: refuses
+  08:15:22 e=40543 two epochs later: network map MAINTENANCE, healthcheck MAINTENANCE, requests on the node: refuses
+  08:15:23 e=40543 set-status online: Network status update request successfully sent. 
+  08:15:53 e=40545 two epochs after set-status online: network map ONLINE, healthcheck ONLINE, requests on the node: serves
+08:15:53 e=40545 r41.s08 done

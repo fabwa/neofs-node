@@ -75,6 +75,7 @@ With the changes:
 |---|---|---|
 | #4433 | `maP3.sh`, `maP8.sh` | `logs/final-4433/MP3-4433-s03.log`, `logs/final-4433/MP8-4433-s08.log` |
 | #4404 | `maP1.sh`, `maP3.sh`, `maK.sh`, `maP7.sh`, `maP9.sh`, `maP10.sh` | `logs/final-4404/*-4404-*.log` (nodes `s03`, `s05`, `s07`; the `m6` nodes next to them ran at the same time) |
+| #4404 with the candidate record read at start | `d3B.sh s06`, `d3B2.sh s07`, `r41.sh s08`, `maP7.sh s06`, `maP9.sh s07`, `maP10.sh s06` (`m6-4404c`: `m6` with #4433 and that version of #4404) | `logs/pass5/*-4404c-*.log`; for comparison `logs/pass3/d3B-m6.log` and `logs/pass3/d3B-4404.log` (the version before) |
 | #4404, why the status is not just set in the command | `maP7.sh` | `logs/logs-MP7-2.log`, node `s07` (a build that sets the status when the command is given): 3 of 4 still end in MAINTENANCE |
 | item 12 | `d3A.sh mm` | `logs/pass3/final-A-mm-i12.log` |
 | item 13 | `d3G.sh` | `logs/pass3/final-G-i13.log` |

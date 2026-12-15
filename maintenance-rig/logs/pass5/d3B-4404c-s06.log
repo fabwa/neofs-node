@@ -1,0 +1,28 @@
+07:57:03 e=40519 d3B.s06 node s06 (Version: v0.58.1-m6c1 ), container 5tjwztzE72uw5bSAuyk6Dvuq8mYxwN3wPsXa4LPSNmdn, epoch length 60 s, restart 8 s after the command
+  07:57:03 e=40519 start: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+case A: set-status maintenance, restart before the next epoch
+  07:58:08 e=40521 set-status maintenance: Network status update request successfully sent. 
+  07:58:16 e=40521 before the restart: network map ONLINE, healthcheck MAINTENANCE, serves 0 of 8
+  07:58:31 e=40521 after the restart: network map ONLINE, healthcheck MAINTENANCE, serves 0 of 8
+  07:59:17 e=40522 epoch +1: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  08:00:18 e=40523 epoch +2: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  08:01:19 e=40524 epoch +3: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  08:02:20 e=40525 epoch +4: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+case C: node in maintenance, set-status online, restart before the next epoch
+  08:02:22 e=40525 set-status maintenance: Network status update request successfully sent. 
+  08:03:21 e=40526 set-status maintenance: Network status update request successfully sent. 
+  08:04:24 e=40527 in maintenance: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  08:05:19 e=40528 set-status online: Network status update request successfully sent. 
+  08:05:27 e=40528 before the restart: network map MAINTENANCE, healthcheck ONLINE, serves 8 of 8
+  08:05:42 e=40528 after the restart: network map MAINTENANCE, healthcheck ONLINE, serves 8 of 8
+  08:06:23 e=40529 epoch +1: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+  08:07:24 e=40530 epoch +2: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+  08:08:24 e=40531 epoch +3: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+  08:09:30 e=40532 epoch +4: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+clean up
+  08:09:33 e=40532 set-status maintenance: Network status update request successfully sent. 
+  08:10:32 e=40533 set-status online: Network status update request successfully sent. 
+  08:11:30 e=40534 set-status online: Network status update request successfully sent. 
+  08:12:29 e=40535 end: network map ONLINE, healthcheck ONLINE, serves 8 of 8
+  container deleted
+08:12:32 e=40535 d3B.s06 done
