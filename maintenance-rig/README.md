@@ -80,6 +80,7 @@ With the changes:
 | item 12 | `d3A.sh mm` | `logs/pass3/final-A-mm-i12.log` |
 | item 13 | `d3G.sh` | `logs/pass3/final-G-i13.log` |
 | evacuation of a shard (separate issue) | `d3C.sh` | `logs/pass3/d3C-m6.log`; with the fix: `logs/pass3/final-C-evac.log` |
+| evacuation of a shard: a copy on the other shard that is marked as redundant | `d3V.sh NODE 240` | `logs/pass5/d3V-evacA-s06.log` (with #4436 only), `logs/pass5/d3V-evacC-s07.log` (with the change), `logs/pass5/d3V-evacB-s07.log` (a first version of it); S is the shard that is evacuated, O the other one |
 | S3 gateway: bucket with objects deleted, DELETE answered 204 (neofs-s3-gw issue) | `d3S.sh`, `d3S2.sh` | `logs/pass4/d3S-m6.log`, `logs/pass4/d3S2-m6.log`; what the gateway logged for the `REP 2` case of `d3S2.sh`: `logs/pass4/d3S2-gateway.log` (addresses replaced by node names) |
 | S3 gateway: AbortMultipartUpload (neofs-s3-gw issue) | `d3M2.sh` | `logs/pass4/d3M2-m6.log` |
 | #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
