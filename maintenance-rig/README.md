@@ -78,6 +78,7 @@ With the changes:
 | #4404 with the candidate record read at start | `d3B.sh s06`, `d3B2.sh s07`, `r41.sh s08`, `maP7.sh s06`, `maP9.sh s07`, `maP10.sh s06` (`m6-4404c`: `m6` with #4433 and that version of #4404) | `logs/pass5/*-4404c-*.log`; for comparison `logs/pass3/d3B-m6.log` and `logs/pass3/d3B-4404.log` (the version before) |
 | #4404, why the status is not just set in the command | `maP7.sh` | `logs/logs-MP7-2.log`, node `s07` (a build that sets the status when the command is given): 3 of 4 still end in MAINTENANCE |
 | item 12 | `d3A.sh mm` | `logs/pass3/final-A-mm-i12.log` |
+| item 15 | `d3W.sh s03` (master ba06ace97), `d3W.sh s04` (master with the change) | `logs/pass6/d3W-master-s03.log`, `logs/pass6/d3W-fix-s04.log`; for these runs `s01` to `s03` ran master ba06ace97 and `s04` the change, and the object requests were sent with a `neofs-cli` of that master. In the second run the `online` command for `s02` after the PUT group did not take effect (4.8); it was repeated after the run |
 | item 13 | `d3G.sh` | `logs/pass3/final-G-i13.log` |
 | evacuation of a shard (separate issue) | `d3C.sh` | `logs/pass3/d3C-m6.log`; with the fix: `logs/pass3/final-C-evac.log` |
 | evacuation of a shard: a copy on the other shard that is marked as redundant | `d3V.sh NODE 240` | `logs/pass5/d3V-evacA-s06.log` (with #4436 only), `logs/pass5/d3V-evacC-s07.log` (with the change), `logs/pass5/d3V-evacB-s07.log` (a first version of it); S is the shard that is evacuated, O the other one |
