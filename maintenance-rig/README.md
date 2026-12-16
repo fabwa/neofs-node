@@ -85,6 +85,9 @@ With the changes:
 | evacuation of a shard: a copy on the other shard that is marked as redundant | `d3V.sh NODE 240` | `logs/pass5/d3V-evacA-s06.log` (with #4436 only), `logs/pass5/d3V-evacC-s07.log` (with the change), `logs/pass5/d3V-evacB-s07.log` (a first version of it); S is the shard that is evacuated, O the other one |
 | S3 gateway: bucket with objects deleted, DELETE answered 204 (neofs-s3-gw issue) | `d3S.sh`, `d3S2.sh` | `logs/pass4/d3S-m6.log`, `logs/pass4/d3S2-m6.log`; what the gateway logged for the `REP 2` case of `d3S2.sh`: `logs/pass4/d3S2-gateway.log` (addresses replaced by node names) |
 | S3 gateway: AbortMultipartUpload (neofs-s3-gw issue) | `d3M2.sh` | `logs/pass4/d3M2-m6.log` |
+| S3 gateway: DELETE while one storage node is stopped and still in the network map, buckets with `EC 3/1`, `EC 2/1` and `REP 2` (neofs-s3-gw#1446) | `d3X.sh` (storage nodes `036198df6`, epochs of 60 s for the run) | `logs/pass8/d3X.log`: "found through" and "marked incomplete" are the gateway's search before a DELETE (`FilePath EQ key`), asked with `neofs-cli` through each of the other seven nodes |
+| S3 gateway: the same in containers without a reserve node (`EC 3/1` over four nodes, `REP 2` over two) | `d3Y.sh` | `logs/pass8/d3Y.log`; what the gateway logged for the DELETE requests: `logs/pass8/d3Y-gateway.log` |
+| S3 gateway: time until `DeleteBucket` answers 409, by the number of objects in the bucket | `d3Z.sh` | `logs/pass8/d3Z.log` |
 | #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
 
 Not quoted in the issue: the other lines of `maC.sh` (search, EC, objects
@@ -94,7 +97,7 @@ four attempts, `logs/logs-MG.log`; `maP7.sh` sends it in the last second),
 `maN.sh` (number of EC parts per node while a node is stopped,
 `logs/logs-MN.log`).
 
-The scripts `d3S.sh`, `d3S2.sh` and `d3M2.sh` take their S3 credentials from a file
+The scripts `d3S.sh`, `d3S2.sh`, `d3M2.sh`, `d3X.sh`, `d3Y.sh` and `d3Z.sh` take their S3 credentials from a file
 `d3/s3creds.sh` (`AK=...`, `SK=...`, issued with `neofs-s3-authmate issue-secret`
 for the user wallet) and go through the first gateway; `rep1` is a location
 constraint for `REP 1` in the gateway configuration.

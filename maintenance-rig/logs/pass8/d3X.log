@@ -1,0 +1,63 @@
+22:08:29 e=49041 d3X (8 nodes ONLINE, epoch length 60 s)
+1. buckets
+  ec3-1: create bucket -> 200
+  ec3-1: container 4H1hhXuHoDan8y3CWGeUPwHzEt2v5D3zzq5A8dSTrtHD, policy: EC 3/1 ; 12 objects; nodes s01..s08 holding a part or copy of at least one: HHHHHHHH
+  ec2-1: create bucket -> 200
+  ec2-1: container CERTqQZMqmFvaMNxt6dGcqq31eEfDZC7UZ5xZLAF18RM, policy: EC 2/1 ; 12 objects; nodes s01..s08 holding a part or copy of at least one: HHHHHHHH
+  rep2: create bucket -> 200
+  rep2: container 3fYHjwTaBbzXFXwBRngh7HxWYkHd7nETYoTNG8dCLjog, policy: REP 2 ; 24 objects; nodes s01..s08 holding a part or copy of at least one: HH-H-HHH
+  node to stop: s07
+  ec3-1: 8 objects have a part or copy on s07; used here: k2 (AgFaG9DQykcWqXNyQ54EsztYgUUWGv7bmUJkarQ9csWx, holders H-H-H-H-) and k3; all online: GET k2 -> 200
+  ec2-1: 6 objects have a part or copy on s07; used here: k1 (ArpTCSg9oox1VNBkq6snEBgQqBa83EXLk29QeAbsoNBV, holders -H---HH-) and k4; all online: GET k1 -> 200
+  rep2: 6 objects have a part or copy on s07; used here: k6 (HBnuRsm7ShM5Ya6HuEo9VoTBCbrpZ9VFiVTF8RLtzJQn, holders ---H--H-) and k11; all online: GET k6 -> 200
+2. s07 is stopped
+  22:11:10 e=49043 s07 stopped; network map says ONLINE
+  ec3-1: search for k2: found through 7 of 7 nodes, marked incomplete by 5 of 7 (exit codes of the seven searches: 5 0 5 5 5 0 5 )
+  ec3-1: search for a key that does not exist: found through 0 of 7 nodes, marked incomplete by 2 of 7 (exit codes of the seven searches: 5 0 5 0 0 0 0 )
+  ec3-1: what the client prints besides the objects (most frequent, with its count):       5 Found 1 objects, result may be incomplete (not all nodes responded). 
+  ec2-1: search for k1: found through 7 of 7 nodes, marked incomplete by 6 of 7 (exit codes of the seven searches: 5 5 5 5 0 5 5 )
+  ec2-1: search for a key that does not exist: found through 0 of 7 nodes, marked incomplete by 5 of 7 (exit codes of the seven searches: 5 5 5 0 5 5 0 )
+  ec2-1: what the client prints besides the objects (most frequent, with its count):       6 Found 1 objects, result may be incomplete (not all nodes responded). 
+  rep2: search for k6: found through 7 of 7 nodes, marked incomplete by 7 of 7 (exit codes of the seven searches: 5 5 5 5 5 5 5 )
+  rep2: search for a key that does not exist: found through 0 of 7 nodes, marked incomplete by 7 of 7 (exit codes of the seven searches: 5 5 5 5 5 5 5 )
+  rep2: what the client prints besides the objects (most frequent, with its count):       7 Found 1 objects, result may be incomplete (not all nodes responded). 
+3. through the gateway, s07 still stopped
+  ec3-1: GET k2 -> 200 (500 answers before: 0)
+  ec3-1: DELETE k2 -> 204 (500 answers before: 0)
+  ec3-1: GET k2 -> 404 (NoSuchKey) (500 answers before: 0); tombstones in the container: 1
+  ec3-1: DELETE of a key that does not exist -> 204 (500 answers before: 0)
+  ec3-1: multi-object delete of k3 and a key that does not exist -> 200: 1 deleted, 1 errors BadRequest  (500 answers before: 0)
+  ec3-1: list -> 200, 10 keys (500 answers before: 1)
+  ec3-1: DeleteBucket -> 500 (InternalError) (500 answers before: 8)
+  ec2-1: GET k1 -> 200 (500 answers before: 0)
+  ec2-1: DELETE k1 -> 204 (500 answers before: 0)
+  ec2-1: GET k1 -> 404 (NoSuchKey) (500 answers before: 0); tombstones in the container: 1
+  ec2-1: DELETE of a key that does not exist -> 204 (500 answers before: 1)
+  ec2-1: multi-object delete of k4 and a key that does not exist -> 200: 2 deleted, 0 errors  (500 answers before: 0)
+  ec2-1: list -> 200, 10 keys (500 answers before: 0)
+  ec2-1: DeleteBucket -> 409 (BucketNotEmpty) (500 answers before: 3)
+  rep2: GET k6 -> 200 (500 answers before: 0)
+  rep2: DELETE k6 -> 204 (500 answers before: 0)
+  rep2: GET k6 -> 404 (NoSuchKey) (500 answers before: 1); tombstones in the container: 1
+  rep2: DELETE of a key that does not exist -> 204 (500 answers before: 0)
+  rep2: multi-object delete of k11 and a key that does not exist -> 200: 2 deleted, 0 errors  (500 answers before: 0)
+  rep2: list -> 200, 22 keys (500 answers before: 0)
+  rep2: DeleteBucket -> 500 (InternalError) (500 answers before: 8)
+  22:11:45 e=49044 network map says ONLINE for s07
+4. s07 is started again
+  22:12:00 e=49044 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  22:12:38 e=49045 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  22:13:41 e=49046 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  22:14:39 e=49047 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  22:15:42 e=49048 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  22:16:40 e=49049 network map: ONLINE; on s07 (H holds, R already removed, - not found): ec3-1 k2=R k3=R ec2-1 k1=R k4=R rep2 k6=R k11=R
+  ec3-1: GET k2 -> 404, GET k3 -> 404, list -> 200 with 10 keys
+  ec2-1: GET k1 -> 404, GET k4 -> 404, list -> 200 with 10 keys
+  rep2: GET k6 -> 404, GET k11 -> 404, list -> 200 with 22 keys
+clean up
+  ec3-1: 10 objects deleted, DeleteBucket -> 204
+  ec2-1: 10 objects deleted, DeleteBucket -> 204
+  rep2: 22 objects deleted, DeleteBucket -> 204
+  bucket of an earlier, aborted run d3x-ec3-1-1797458584: 10 objects deleted, DeleteBucket -> 204
+  bucket of an earlier, aborted run d3x-ec2-1-1797458584: 10 objects deleted, DeleteBucket -> 204
+22:17:59 e=49050 d3X done; network map says ONLINE for s07, 8 nodes ONLINE

@@ -1,0 +1,33 @@
+22:23:04 e=49059 d3Y (epoch length 60 s), node to stop: s06
+1. containers
+  T1: container HRwURPSyckfaafS3zjAjrd1YazGufFFSFxBrqx5cNvAf on s05 s06 s07 s08; last PUT through the gateway -> 200; GET k1 -> 200; holders of k1 (s01..s08): ----HHHH
+  T2: container 6rqYiywD7XBFyE841boJffFxKsjMdWkDZmYqtRqtyDRo on s05 s06; last PUT through the gateway -> 200; GET k1 -> 200; holders of k1 (s01..s08): ----HH--
+2. s06 is stopped
+  22:23:40 e=49059 s06 stopped; network map says ONLINE
+  T1: search for k1 through the container nodes that are left (s05 s07 s08 ): found through 3 of 3 nodes, marked incomplete by 1 of 3; for a key that does not exist: found through 0 of 3 nodes, marked incomplete by 2 of 3
+  T2: search for k1 through the container nodes that are left (s05 ): found through 1 of 1 nodes, marked incomplete by 1 of 1; for a key that does not exist: found through 0 of 1 nodes, marked incomplete by 1 of 1
+3. through the gateway, s06 still stopped
+  T1: DELETE k1 -> 204 () (500 answers before: 5); tombstones in the container now: 1
+  T1: GET k1 -> 404 (NoSuchKey) (500 answers before: 0)
+  T1: DELETE k1 once more -> 204 () (500 answers before: 0)
+  T1: DELETE of a key that does not exist -> 204 (500 answers before: 0)
+  T1: neofs-cli object delete of k2 through s05 -> exit code 5: Object 222x3yZu1LQvxTi3MnXirVioDHxoamLb5mtwoJsuzd3v removed partially (incomplete status).   ID: 7kJnqpDDUHx4otq6MsqjaSq3fomMR9Th6ZChJzWDv9H2   CID: HRwURPSyckfaafS3zjAjrd1YazGufFFSFxBrqx5cNvAf 
+  T1: tombstones in the container now: 2; k2 on the nodes (s01..s08; H holds, R already removed, - not found, E no answer): ----RERR
+  T2: DELETE k1 -> 204 () (500 answers before: 1); tombstones in the container now: 1
+  T2: GET k1 -> 404 (NoSuchKey) (500 answers before: 0)
+  T2: DELETE k1 once more -> 204 () (500 answers before: 0)
+  T2: DELETE of a key that does not exist -> 204 (500 answers before: 0)
+  T2: neofs-cli object delete of k2 through s05 -> exit code 5: Object GRygGeHvTMLbNcabwoGoShmbgDHCupB6cxVRkfkcFbE2 removed partially (incomplete status).   ID: GoCHzT9L9DSPHdbMpy1uJvsYZ9XAJwKGiALmcm1sKSCo   CID: 6rqYiywD7XBFyE841boJffFxKsjMdWkDZmYqtRqtyDRo 
+  T2: tombstones in the container now: 2; k2 on the nodes (s01..s08; H holds, R already removed, - not found, E no answer): ----RE--
+  22:23:55 e=49059 network map says ONLINE for s06
+4. s06 is started again
+  22:24:10 e=49060 network map: ONLINE; on s06: T1 k1=R k2=R T2 k1=H k2=H
+  22:25:13 e=49061 network map: ONLINE; on s06: T1 k1=R k2=R T2 k1=R k2=R
+  22:26:10 e=49062 network map: ONLINE; on s06: T1 k1=R k2=R T2 k1=R k2=R
+  22:27:13 e=49063 network map: ONLINE; on s06: T1 k1=R k2=R T2 k1=R k2=R
+  T1: GET k1 -> 404, GET k2 -> 404, GET k3 -> 200
+  T2: GET k1 -> 404, GET k2 -> 404, GET k3 -> 200
+clean up
+  T1: container delete -> container has been removed: HRwURPSyckfaafS3zjAjrd1YazGufFFSFxBrqx5cNvAf
+  T2: container delete -> container has been removed: 6rqYiywD7XBFyE841boJffFxKsjMdWkDZmYqtRqtyDRo
+22:28:18 e=49064 d3Y done; network map says ONLINE for s06, 8 nodes ONLINE
