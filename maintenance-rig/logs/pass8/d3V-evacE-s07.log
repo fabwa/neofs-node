@@ -1,0 +1,27 @@
+16:09:57 e=52971 d3V.s07 node s07 (Version: v0.58.1-m6v5 ), container 64fgHa6HMLPVb9suWVdRfSk7d54pnxkwWPqdAi7SspZU
+  stored through s01: 240 of 240
+  shard S=A2ZbemzszNa2F7XikDciwW holds 65 of the objects, other shard O=ESC9RLqaaMWiKFwQVHAmv5
+1. first evacuation, then the shard is writable again
+  set-mode read-only: Shard mode update request successfully sent.
+  evacuate: Objects moved: 3329 Shard has successfully been evacuated. 
+  16:14:14 e=52987 after the first evacuation: S only 0, S+O 65, O only 0, neither 0
+  set-mode read-write: Shard mode update request successfully sent.
+2. second evacuation as soon as copies are marked as redundant
+  16:19:58 first marks seen 344 s after read-write: 15 object(s)
+  set-mode read-only: Shard mode update request successfully sent.
+  evacuate: Objects moved: 600 Shard has successfully been evacuated. 
+  16:20:14 copies on O marked as redundant before the second evacuation ended: 22
+  16:20:20 e=53010 these objects, right after the second evacuation: S only 0, S+O 22, O only 0, neither 0
+3. the shard stays read-only
+  16:21:11 e=53013 marked before the evacuation, step 1: S only 0, S+O 22, O only 0, neither 0
+  16:22:02 e=53016 marked before the evacuation, step 2: S only 0, S+O 22, O only 0, neither 0
+  16:22:53 e=53019 marked before the evacuation, step 3: S only 0, S+O 22, O only 0, neither 0
+  16:23:44 e=53022 marked before the evacuation, step 4: S only 0, S+O 22, O only 0, neither 0
+  16:24:35 e=53026 marked before the evacuation, step 5: S only 0, S+O 22, O only 0, neither 0
+  16:25:26 e=53029 marked before the evacuation, step 6: S only 0, S+O 22, O only 0, neither 0
+  16:25:44 e=53030 all objects of S, at the end: S only 0, S+O 65, O only 0, neither 0
+  marked after the second evacuation: 0
+clean up
+  set-mode read-write: Shard mode update request successfully sent.
+  container deleted
+16:25:47 e=53030 d3V.s07 done
