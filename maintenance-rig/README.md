@@ -60,8 +60,8 @@ serves (`2049`) or refuses (`1027`).
 | 4.9 | `maP10.sh NODE` (`m6`) | `logs/final-4433/MP10-m6-s06.log`, `logs/final-4404/MP10-m6-s06.log` |
 | 1.12 | `d3G.sh` (`m6`) | `logs/pass3/d3G-m6.log` |
 | 1.13 | `d3E3.sh` (`m6`) | `logs/pass3/d3E3-m6.log` |
-| 4.10 | `d3B.sh`, `d3B2.sh` (`m6`) | `logs/pass3/d3B-m6.log`; with the candidate record (`neofs-adm fschain netmap-candidates`) and the restart after the epoch change: `logs/pass3/d3B2-m6.log`; with #4404: `logs/pass3/d3B-4404.log` |
-| 4.11 | `d3H.sh` (`m6`) | `logs/pass3/d3H-m6.log` (the second case ran while the epoch was 180 s) |
+| 4.10 | `d3B.sh`, `d3B2.sh` (`m6`) | `logs/pass3/d3B-m6.log`; with the candidate record (`neofs-adm fschain netmap-candidates`) and the restart after the epoch change: `logs/pass3/d3B2-m6.log`; with #4404: `logs/pass3/d3B-4404.log`; with item 14 (version `v0.58.1-m6w2`: `m6` with #4433, #4448 and the two commits of item 14): `logs/pass8/d3B-i14-s06.log` |
+| 4.11 | `d3H.sh` (`m6`) | `logs/pass3/d3H-m6.log` (the second case ran while the epoch was 180 s); with item 14 (`v0.58.1-m6w2`): `logs/pass8/d3H-i14-s07.log`, where the second case is as before |
 | 5.1 | `d3A.sh mm`, `d3A.sh ctl` (`m6`) | `logs/pass3/d3A-mm.log`, `logs/pass3/d3A-ctl.log`; K1 are the objects with `s03` as the first reserve node, K2 with `s03` as the second one |
 | 5.2 | `d3D.sh early`, `d3D.sh late` (`m6`, epochs of 180 s) | `logs/pass3/d3D-early.log`, `logs/pass3/d3D-late.log` |
 | 6.1 | `d3F.sh` (`m6`) | `logs/pass3/d3F-m6.log`; X1 is `REP 2 CBF 1 SELECT 4`, X2 `EC 3/1 CBF 1 SELECT 4`, Y `REP 2 CBF 2 SELECT 2` |
