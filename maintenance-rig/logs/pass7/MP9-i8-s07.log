@@ -1,5 +1,5 @@
-21:30:19 MP9 s07 start: version v0.58.1-m6u1; network map/node/requests: ONLINE/ONLINE/serves
-  s07: epoch change seen 21:30:33, set-status maintenance sent 21:30:48, next epoch change seen 21:30:49; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/ONLINE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
-  s07: epoch change seen 21:33:14, set-status maintenance sent 21:33:28, next epoch change seen 21:33:30; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
-  s07: epoch change seen 21:35:54, set-status maintenance sent 21:36:09, next epoch change seen 21:36:10; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
-21:38:23 MP9 s07 done: ONLINE/ONLINE/serves
+21:13:06 MP9 s07 start: version v0.58.1-m6t1; network map/node/requests: ONLINE/ONLINE/serves
+  s07: epoch change seen 21:13:12, set-status maintenance sent 21:13:27, next epoch change seen 21:13:28; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/ONLINE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+  s07: epoch change seen 21:15:52, set-status maintenance sent 21:16:07, next epoch change seen 21:16:08; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+  s07: epoch change seen 21:18:33, set-status maintenance sent 21:18:47, next epoch change seen 21:18:49; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+21:21:01 MP9 s07 done: ONLINE/ONLINE/serves
