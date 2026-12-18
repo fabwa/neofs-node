@@ -1,0 +1,10 @@
+create pl-wo3-1797613419: 200
+put 30:      30 200 
+17:03:48 e=58170 ME4 baseline
+  [all online] 16 parallel clients, 30 s, GET on a bucket that does not use s03: 0s: 0 of 4315 fail  15s: 0 of 4231 fail  30s: 0 of 12 fail  | total: 0 of 8558 fail (0.0%)
+17:04:20 e=58170 ME4 s03 switched to maintenance
+  [maintenance, first 150 s] 16 parallel clients, 150 s, GET on a bucket that does not use s03: 0s: 69 of 4582 fail  15s: 0 of 3196 fail  30s: 67 of 4093 fail  45s: 0 of 4322 fail  60s: 0 of 4151 fail  75s: 0 of 3490 fail  90s: 67 of 3745 fail  105s: 0 of 4115 fail  120s: 0 of 4051 fail  135s: 0 of 3747 fail  150s: 0 of 14 fail  | total: 203 of 39506 fail (0.5%)
+17:08:35 e=58175 ME4 two epochs later
+  [maintenance, later] 16 parallel clients, 90 s, GET on a bucket that does not use s03: 0s: 69 of 4577 fail  15s: 41 of 4558 fail  30s: 0 of 4707 fail  45s: 0 of 2918 fail  60s: 0 of 4105 fail  75s: 69 of 4284 fail  90s: 0 of 14 fail  | total: 179 of 25163 fail (0.7%)
+17:10:41 e=58177 ME4 s03 online again
+  [online again] 16 parallel clients, 30 s, GET on a bucket that does not use s03: 0s: 0 of 4209 fail  15s: 0 of 4438 fail  30s: 0 of 15 fail  | total: 0 of 8662 fail (0.0%)

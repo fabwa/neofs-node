@@ -1,0 +1,17 @@
+15:47:11 e=57943 MH[mm] put 40 REP 2 and 40 EC 2/1 objects
+15:48:30 e=57944 MH[mm] on s03: 23 REP objects, 33 EC objects; on the other nodes (count of objects by number of copies/parts): REP 1:23 2:0 3:0 | EC 1:0 2:33 3:0
+15:49:17 e=57945 MH[mm] s03 in maintenance, still up: REP 1:23 2:0 3:0 | EC 1:0 2:33 3:0
+15:49:17 e=57945 MH[mm] s03 stopped
+  stop +1 epochs (e=57946) netmap(s03)=MAINTENANCE: REP 1:23 2:0 3:0 | EC 1:0 2:33 3:0
+  stop +2 epochs (e=57947) netmap(s03)=MAINTENANCE: REP 1:23 2:0 3:0 | EC 1:0 2:33 3:0
+  stop +3 epochs (e=57948) netmap(s03)=MAINTENANCE: REP 1:23 2:0 3:0 | EC 1:0 2:33 3:0
+  stop +4 epochs (e=57949) netmap(s03)=absent: REP 1:0 2:23 3:0 | EC 1:0 2:33 3:0
+  stop +5 epochs (e=57950) netmap(s03)=absent: REP 1:0 2:23 3:0 | EC 1:0 2:33 3:0
+  stop +6 epochs (e=57951) netmap(s03)=absent: REP 1:0 2:23 3:0 | EC 1:0 2:33 3:0
+  stop +7 epochs (e=57952) netmap(s03)=absent: REP 1:0 2:23 3:0 | EC 1:0 2:33 3:0
+  stop +8 epochs (e=57953) netmap(s03)=absent: REP 1:0 2:23 3:0 | EC 1:0 2:33 3:0
+15:57:51 e=57954 MH[mm] s03 started
+  start +1 epochs netmap(s03)=ONLINE: REP letters -HHH x9  H-HH x9  HHH- x5  | EC letters -HHH x12  H-HH x12  HHH- x9  
+  start +2 epochs netmap(s03)=ONLINE: REP letters --HH x9  -HH- x6  H-H- x7  HHH- x1  | EC letters -HHH x12  H-HH x12  HHH- x9  
+  start +3 epochs netmap(s03)=ONLINE: REP letters --HH x9  -HH- x7  H-H- x7  | EC letters -HHH x12  H-HH x12  HHH- x9  
+16:01:45 e=57957 MH[mm] done

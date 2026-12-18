@@ -1,0 +1,26 @@
+16:25:46 e=58048 d3A.mm container 3inDDbvRA86gnAsTHqk3F2Lhe6pa49AazD7Y4h1gXbCn, epoch length 15 s
+  stored through s05: 60 of 60
+  classes: K1 (s04 primary, s03 first reserve) 14, K2 (s04 primary, s03 second reserve) 10, of 60
+  16:26:28 e=58051 all online: s03=ONLINE s04=ONLINE | two live copies: K1 0 of 14, K2 0 of 10
+  16:26:53 e=58052 s03 in maintenance: s03=MAINTENANCE s04=ONLINE | two live copies: K1 0 of 14, K2 0 of 10
+16:27:07 e=58053 d3A.mm s04 stopped
+  16:28:57 e=58060 s04 stopped, step 1: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:31:01 e=58068 s04 stopped, step 2: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:33:05 e=58075 s04 stopped, step 3: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:35:09 e=58083 s04 stopped, step 4: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:37:12 e=58091 s04 stopped, step 5: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:39:16 e=58099 s04 stopped, step 6: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:41:19 e=58106 s04 stopped, step 7: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:43:23 e=58114 s04 stopped, step 8: s03=MAINTENANCE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  copies of K1 per node (s01 s02 s03 s04; H holds, - not found, M maintenance, E no answer):
+         14 HHME
+  copies of K2 per node:
+         10 HHME
+16:43:58 e=58116 d3A.mm s03 online again
+  16:45:48 e=58123 s03 online again, s04 still stopped, step 1: s03=ONLINE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:47:52 e=58131 s03 online again, s04 still stopped, step 2: s03=ONLINE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:49:56 e=58138 s03 online again, s04 still stopped, step 3: s03=ONLINE s04=absent | two live copies: K1 14 of 14, K2 10 of 10
+  16:51:11 e=58143 s04 started again: s03=ONLINE s04=ONLINE | two live copies: K1 14 of 14, K2 10 of 10
+16:51:25 e=58144 d3A.mm netmap ONLINE=8
+  container deleted
+16:51:26 e=58144 d3A.mm done

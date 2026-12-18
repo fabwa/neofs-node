@@ -1,0 +1,21 @@
+17:55:03 e=58222 r42 node s07 (Version: v0.59.0-72-gd57b73093 ), container 52rx6SsrWH11wRvnQ3yDu6fxJf95Jywk33JeC9pUdLHV, epoch length 60 s
+  stored through s01: 48 of 48
+  17:55:58 e=58223 all online: network map ONLINE, healthcheck ONLINE, serves 8 of 8 | objects of s07 with two live copies elsewhere: 0 of 25
+  17:57:19 e=58225 set-status maintenance: Network status update request successfully sent. 
+  17:58:24 e=58226 in maintenance: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  restart by the caller: s07: Version: v0.59.0-72-gd57b73093 
+  17:58:40 e=58226 after the restart (Version: v0.59.0-72-gd57b73093 ): network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  17:59:28 e=58227 epoch +1: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  18:00:26 e=58228 epoch +2: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  18:01:29 e=58229 epoch +3: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 8
+  18:01:32 e=58229 before the stop: network map MAINTENANCE | objects of s07 with two live copies elsewhere: 0 of 25
+18:01:46 e=58229 r42 s07 switched off
+  18:02:36 e=58230 switched off: network map MAINTENANCE | objects of s07 with two live copies elsewhere: 0 of 25
+  18:03:41 e=58231 switched off: network map MAINTENANCE | objects of s07 with two live copies elsewhere: 0 of 25
+  18:04:45 e=58232 switched off: network map MAINTENANCE | objects of s07 with two live copies elsewhere: 0 of 25
+  18:05:33 e=58233 started again: network map MAINTENANCE, healthcheck MAINTENANCE
+  18:05:33 e=58233 set-status online: Network status update request successfully sent. 
+  18:06:32 e=58234 set-status online: Network status update request successfully sent. 
+  18:07:36 e=58235 end: network map ONLINE, healthcheck ONLINE
+  container deleted
+18:07:37 e=58235 r42 s07 done

@@ -90,6 +90,61 @@ With the changes:
 | S3 gateway: time until `DeleteBucket` answers 409, by the number of objects in the bucket | `d3Z.sh` | `logs/pass8/d3Z.log` |
 | #4426, tombstones signed by the client and sent through an outside node | `maP5.sh` with `tsput/` | `logs/logs-MP5.log` |
 
+## All of it on one build
+
+On 18 December 2026 the observations that the issue lists as fixed were measured once more with all
+eight storage nodes on master d57b73093, which has every merged item, and a `neofs-cli` of the same
+master (Inner Ring nodes and contracts as before). Epochs of 60 s for the `ma[B-O]` scripts, `d3B.sh`
+and `d3H.sh`, 15 s for the others. Logs in `logs/pass9/`; "before" is the number of the issue.
+
+| Observation | Script | Log | Before | On master d57b73093 |
+|---|---|---|---|---|
+| 1.1 to 1.5 | `maJ.sh` | `maJ.log`, the lines `[maintenance]` | 22 of 48, 14 of 24, 16 of 40, 12 of 32, 13 of 32 fail | 0 of 48, 0 of 24, 0 of 40, 0 of 32, 0 of 32 |
+| 1.6 | `maM2.sh` | `maM2.log` | 4 of 12 | 0 of 12 |
+| 1.7 to 1.9 | `maI.sh` | `maI.log` | 5 of 12, 1 of 4, 2 of 3 | 0 of 12, 0 of 4, 0 of 3 |
+| 1.10 | `maJ.sh`, `maE.sh` | `maJ.log`, `gw-stock-gwE.log` (the lines "native search") | 14 of 48 searches fail with `1027` | 0 of 40; the result is marked incomplete while the node is in maintenance, as with the node stopped |
+| 1.12 | `d3G.sh` | `d3G.log` | 19 of 32 payload-only reads fail | 0 of 32 |
+| 2.1 | `maL.sh 2` | `maL2.log` | 31 of 64 reads find a deleted object | 0 of 64, and 0 of 32 in each of the eight epochs after |
+| 2.2 | `maL.sh 7` | `maL7.log` | all 16 objects back, 64 of 64 | 0 of 64, and 0 of 32 in each of the eight epochs after |
+| 2.3 | `maB.sh 7` | `maB7.log` | 14 of 16 deletes accepted, none back | 16 of 16 accepted, none back |
+| 3.3 | `maO.sh`, `maL.sh` | `maO.log`, `maL2.log`, `maL7.log` | the tombstone of a delete through an outside node does not reach the node | 16 of 16 deletes "removed successfully"; the node answers "already removed" for 16 of 16 right after it went online |
+| 4.1 | `r41.sh s08`, `maP1.sh` | `r41-s08.log`, `maP1-s03.log` | serves 6 of 6 after the restart | refuses 6 of 6; the repeated command and `online` take effect |
+| 4.4 | `maF.sh` | `maF.log` | ONLINE for three epochs, then dropped | ONLINE in all seven epochs |
+| 4.5 | `nodeinfo.sh` | `nodeinfo.log` | `state: offline` for every node | `state: online` |
+| 4.6 | `metric.sh s05` | `metric.log` | no metric | `neofs_node_state_netmap_status` changes 3 s after the command and back |
+| 4.7 | `maP3.sh`, `maP8.sh s08` | `maP3-s03.log`, `maP8-s08.log` | ONLINE in the network map, refuses 6 of 6 | ONLINE and serves 6 of 6; after the reload ONLINE and serves |
+| 4.8, `online` | `maP7.sh s06 "14.9 14.9 14.9"` | `maP7-s06.log` | 15 of 15 end as MAINTENANCE in the network map | 3 of 3 end ONLINE, one epoch after the command |
+| 4.8, `maintenance` | `maP9.sh s07 "14.9 14.9 14.9"` | `maP9-s07.log` | 8 of 9 stay ONLINE in the network map | 3 of 3 end MAINTENANCE |
+| 4.9 | `maP10.sh s06` | `maP10-s06.log` | the second command is ignored, 4 of 4 | 4 of 4 end in the state of the last command |
+| 4.10 | `d3B.sh s06 8` | `d3B-s06.log` | ONLINE in the four epochs after, serves 13 of 13 | MAINTENANCE in the four epochs after, serves 0 of 6; the other way round ONLINE, serves 6 of 6 |
+| 4.11, first case | `d3H.sh s07` | `d3H-s07.log` | absent in the six epochs after | in the network map in all six; the second case is as before |
+| 4.12 | `d3W.sh s03` | `d3W-s03.log` | 14 of 14 refused requests counted as successful | 0 of 14 for each of PUT, SEARCH, HEAD, GET, DELETE |
+| 4.13, the refusing | `d3J.sh s06` | `d3J-s06.log` | ONLINE in the network map, refuses | ONLINE and serves 6 of 6 in five epochs |
+| 5, EC parts | `maH.sh mm` | `maH-mm.log` | 10 of 29 parts re-created within the first epoch | 0 of 33 in the three epochs until the node is dropped |
+| 5.1 | `d3A.sh mm` | `d3A-mm.log` | 0 of 9 lost copies re-created in 16 minutes | 14 of 14 within two minutes |
+
+`maO.log` also shows 3.1 and 3.2 as before (they stay).
+
+1.11, the S3 gateway, with the storage nodes on that master and epochs of 60 s. Three binaries of the first
+gateway: the 0.48.1 of the cluster ("stock"); 0.48.1 built with neofs-sdk-go f5c1a82, the commit before the
+changes of the pool ("before"); 0.48.1 built with c1c12da, which has neofs-sdk-go#948, #947 and #946
+("with"). `gwE.log` is `maE.sh` and `gwE4.log` is `maE4.sh`, both with the credentials of `d3/s3creds.sh`;
+`gwE5.sh` sends a round of 30 GET and 10 PUT about every 9 s. All numbers are for the bucket whose policy
+excludes the node in maintenance.
+
+| | stock | before | with |
+|---|---|---|---|
+| one client, GET x60 / PUT x20 failing, round in the epoch of the command (`gw-*-gwE.log`) | 14 / 9 | 19 / 3 | 17 / 5 |
+| the same three epochs later | 17 / 5 | 13 / 3 | 0 / 0 |
+| 16 clients, first 150 s (`gw-*-gwE4.log`) | 203 of 39,506 | 204 of 39,240 | 66 of 42,208, all in the first 15 s |
+| 16 clients, 90 s, two epochs later | 179 of 25,163 | 200 of 25,118 | 0 of 25,702 |
+| one client, rounds until the network map shows the state (`gw-*-gwE5.log`) | | 5 of 5 with failures | 5 of 5 with failures (4 to 8 of 30 GET) |
+| the 17 rounds after that | | 17 of 17 with failures (3 to 13 of 30 GET) | 0 of 17 |
+
+4.2 on that master, `r42.sh` with epochs of 60 s: a node in maintenance is restarted by the wrapper, with a
+binary that reports another version (`r42-other-version-s06.log`) or with the same binary
+(`r42-same-binary-s07.log`), and switched off three epochs later.
+
 Not quoted in the issue: the other lines of `maC.sh` (search, EC, objects
 with a copy on another node; `logs/logs-MC.log`), `maG.sh` (`set-status online` sent
 up to 59 s after an epoch change of 60 s epochs; the node ended ONLINE in all

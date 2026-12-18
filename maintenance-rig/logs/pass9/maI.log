@@ -1,0 +1,8 @@
+14:27:21 e=57865 MI all online: PUT of 70 MiB objects via s01: 4 of 4 acknowledged
+  GET via s02: ok=4 maintenance=0 other=0 | via s05 (outside): ok=4 maintenance=0 other=0
+14:28:20 e=57866 MI s03 in maintenance (network map shows it)
+  GET of the 4 existing objects via s01: ok=4 maintenance=0 other=0 | via s02: ok=4 maintenance=0 other=0 | via s04: ok=4 maintenance=0 other=0 | via s05 (outside): ok=4 maintenance=0 other=0
+  PUT via s01: 3 of 3 acknowledged
+  PUT via s05 (outside): 3 of 3 acknowledged
+14:29:24 e=57867 MI s03 online again: GET of the 4 via s05: ok=4 maintenance=0 other=0
+  cleanup: acked=10 failed=0

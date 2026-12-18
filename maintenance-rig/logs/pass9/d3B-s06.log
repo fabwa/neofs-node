@@ -1,0 +1,28 @@
+14:15:29 e=57853 d3B.s06 node s06 (Version: v0.59.0-72-gd57b73093 ), container BwXByEGV97tjdzUYUmkqavhBNcBJiCfdR5GDmx2SpNnD, epoch length 60 s, restart 8 s after the command
+  14:15:30 e=57853 start: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+case A: set-status maintenance, restart before the next epoch
+  14:16:04 e=57854 set-status maintenance: Network status update request successfully sent. 
+  14:16:12 e=57854 before the restart: network map ONLINE, healthcheck MAINTENANCE, serves 0 of 6
+  14:16:27 e=57854 after the restart: network map ONLINE, healthcheck MAINTENANCE, serves 0 of 6
+  14:17:13 e=57855 epoch +1: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 6
+  14:18:14 e=57856 epoch +2: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 6
+  14:19:14 e=57857 epoch +3: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 6
+  14:20:15 e=57858 epoch +4: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 6
+case C: node in maintenance, set-status online, restart before the next epoch
+  14:20:17 e=57858 set-status maintenance: Network status update request successfully sent. 
+  14:21:16 e=57859 set-status maintenance: Network status update request successfully sent. 
+  14:22:19 e=57860 in maintenance: network map MAINTENANCE, healthcheck MAINTENANCE, serves 0 of 6
+  14:23:14 e=57861 set-status online: Network status update request successfully sent. 
+  14:23:22 e=57861 before the restart: network map MAINTENANCE, healthcheck MAINTENANCE, serves 6 of 6
+  14:23:36 e=57861 after the restart: network map MAINTENANCE, healthcheck MAINTENANCE, serves 6 of 6
+  14:24:17 e=57862 epoch +1: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+  14:25:23 e=57863 epoch +2: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+  14:26:23 e=57864 epoch +3: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+  14:27:24 e=57865 epoch +4: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+clean up
+  14:27:26 e=57865 set-status maintenance: Network status update request successfully sent. 
+  14:28:25 e=57866 set-status online: Network status update request successfully sent. 
+  14:29:24 e=57867 set-status online: Network status update request successfully sent. 
+  14:30:27 e=57868 end: network map ONLINE, healthcheck ONLINE, serves 6 of 6
+  container deleted
+14:30:31 e=57868 d3B.s06 done

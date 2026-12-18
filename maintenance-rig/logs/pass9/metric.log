@@ -1,0 +1,4 @@
+16:17:29 e=58016 s05 online: network map ONLINE; metric: neofs_node_state_netmap_status 1 
+16:17:32 e=58016 s05 3 s after set-status maintenance: network map ONLINE; metric: neofs_node_state_netmap_status 3 
+16:17:42 e=58017 s05 after the epoch change: network map MAINTENANCE; metric: neofs_node_state_netmap_status 3 
+16:17:58 e=58018 s05 after set-status online and an epoch change: network map ONLINE; metric: neofs_node_state_netmap_status 1 

@@ -1,0 +1,5 @@
+16:02:44 MP9 s07 start: version v0.59.0-72-gd57b73093; network map/node/requests: ONLINE/ONLINE/serves
+  s07: epoch change seen 16:02:55, set-status maintenance sent 16:03:10, next epoch change seen 16:03:11; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/ONLINE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+  s07: epoch change seen 16:05:36, set-status maintenance sent 16:05:50, next epoch change seen 16:05:52; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/ONLINE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+  s07: epoch change seen 16:08:16, set-status maintenance sent 16:08:31, next epoch change seen 16:08:32; network map/node/requests on the node after 1, 2, 3 epoch changes: ONLINE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses, MAINTENANCE/MAINTENANCE/refuses
+16:10:44 MP9 s07 done: ONLINE/ONLINE/serves

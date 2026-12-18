@@ -1,0 +1,33 @@
+16:51:35 e=58145 d3W.s03 node s03; containers: public 6Lg3AX5EduH7XLaJjQ6DhZX9drhCrurPXdBGo8qevRV3, private HuizmAaWRvqzE5EhqgaMhHjPh4bw7wB4Em7j5ytUc5Qz, without reserve nodes (s01 and s02) 6jqXMTijuqGGLn2gCAZGz3wvudhMQJgptHwca484Lsgb
+  objects of the public container with a copy on s03: 47; in the private container: 14
+  served (s03 online, network map says ONLINE)
+    PUT:    14 x OK; 
+    SEARCH: 14 x OK; 
+    HEAD:   14 x OK; 
+    GET:    14 x OK; 
+    DELETE: 14 x OK; 
+    counters of s03: PUT +14, successful +14;  SEARCH +14, successful +14;  HEAD +333, successful +333;  GET +14, successful +14;  DELETE +14, successful +14;  
+  denied (another user, private container)
+    PUT:    14 x 2048 access denied; 
+    SEARCH: 14 x 2048 access denied; 
+    HEAD:   14 x 2048 access denied; 
+    GET:    14 x 2048 access denied; 
+    DELETE: 14 x 2048 access denied; 
+    counters of s03: PUT +14, successful +0;  SEARCH +14, successful +0;  HEAD +341, successful +327;  GET +14, successful +0;  DELETE +14, successful +0;  
+  incomplete (s02 in maintenance, network map says MAINTENANCE; container over s01 and s02)
+    PUT:    6 x incomplete; 
+    counters of s03: PUT +6, successful +0;  SEARCH +0, successful +0;  HEAD +68, successful +68;  GET +0, successful +0;  DELETE +0, successful +0;  
+  16:54:37 s02 online again, network map says ONLINE
+  16:54:54 e=58157 s03 in maintenance, network map says MAINTENANCE
+  maintenance
+    PUT:    14 x 1027 node is under maintenance; 
+    SEARCH: 14 x 1027 node is under maintenance; 
+    HEAD:   14 x 1027 node is under maintenance; 
+    GET:    14 x 1027 node is under maintenance; 
+    DELETE: 14 x 1027 node is under maintenance; 
+    counters of s03: PUT +14, successful +0;  SEARCH +14, successful +0;  HEAD +14, successful +0;  GET +14, successful +0;  DELETE +14, successful +0;  
+  16:55:43 e=58160 s03 online again, network map says ONLINE
+  container 6Lg3AX5EduH7XLaJjQ6DhZX9drhCrurPXdBGo8qevRV3 deleted
+  container HuizmAaWRvqzE5EhqgaMhHjPh4bw7wB4Em7j5ytUc5Qz deleted
+  container 6jqXMTijuqGGLn2gCAZGz3wvudhMQJgptHwca484Lsgb deleted
+16:55:46 e=58160 d3W.s03 done

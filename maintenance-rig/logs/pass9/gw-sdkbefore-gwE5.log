@@ -1,0 +1,29 @@
+create tm-wo3-1797618234: 200
+put 30:      30 200 
+18:24:04 e=58266 all online
+  +0 s, e=58266, network map says ONLINE: GET 0 of 30 fail, PUT 0 of 10 fail
+18:25:20 e=58267 set-status maintenance sent to s03, 20 s after an epoch change
+  +1 s, e=58267, network map says ONLINE: GET 6 of 30 fail, PUT 3 of 10 fail
+  +9 s, e=58267, network map says ONLINE: GET 5 of 30 fail, PUT 2 of 10 fail
+  +18 s, e=58267, network map says ONLINE: GET 7 of 30 fail, PUT 2 of 10 fail
+  +26 s, e=58267, network map says ONLINE: GET 7 of 30 fail, PUT 1 of 10 fail
+  +35 s, e=58267, network map says ONLINE: GET 8 of 30 fail, PUT 4 of 10 fail
+  +43 s, e=58268, network map says MAINTENANCE: GET 6 of 30 fail, PUT 2 of 10 fail
+  +52 s, e=58268, network map says MAINTENANCE: GET 4 of 30 fail, PUT 1 of 10 fail
+  +61 s, e=58268, network map says MAINTENANCE: GET 9 of 30 fail, PUT 1 of 10 fail
+  +70 s, e=58268, network map says MAINTENANCE: GET 8 of 30 fail, PUT 2 of 10 fail
+  +78 s, e=58268, network map says MAINTENANCE: GET 4 of 30 fail, PUT 2 of 10 fail
+  +87 s, e=58268, network map says MAINTENANCE: GET 4 of 30 fail, PUT 2 of 10 fail
+  +95 s, e=58268, network map says MAINTENANCE: GET 6 of 30 fail, PUT 1 of 10 fail
+  +104 s, e=58269, network map says MAINTENANCE: GET 13 of 30 fail, PUT 2 of 10 fail
+  +113 s, e=58269, network map says MAINTENANCE: GET 3 of 30 fail, PUT 4 of 10 fail
+  +121 s, e=58269, network map says MAINTENANCE: GET 9 of 30 fail, PUT 3 of 10 fail
+  +130 s, e=58269, network map says MAINTENANCE: GET 11 of 30 fail, PUT 3 of 10 fail
+  +138 s, e=58269, network map says MAINTENANCE: GET 7 of 30 fail, PUT 2 of 10 fail
+  +147 s, e=58269, network map says MAINTENANCE: GET 9 of 30 fail, PUT 2 of 10 fail
+  +155 s, e=58269, network map says MAINTENANCE: GET 5 of 30 fail, PUT 1 of 10 fail
+  +164 s, e=58270, network map says MAINTENANCE: GET 6 of 30 fail, PUT 2 of 10 fail
+  +173 s, e=58270, network map says MAINTENANCE: GET 11 of 30 fail, PUT 2 of 10 fail
+  +181 s, e=58270, network map says MAINTENANCE: GET 4 of 30 fail, PUT 2 of 10 fail
+18:29:05 e=58271 s03 online again
+  +1 s, e=58271, network map says ONLINE: GET 0 of 30 fail, PUT 0 of 10 fail

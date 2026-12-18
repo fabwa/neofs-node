@@ -1,0 +1,12 @@
+16:04:37 e=57968 MP8 s08 start: version v0.59.0-72-gd57b73093
+  online: network map says ONLINE, Price there 10; node says ONLINE; asked on the node itself: serves (2049 for an object it does not have)
+  set-status maintenance: exit=0 Network status update request successfully sent. 
+  in maintenance: network map says MAINTENANCE, Price there 10; node says MAINTENANCE; asked on the node itself: refuses (1027)
+  attribute Price changed in the configuration, SIGHUP sent
+  3 s later: network map says MAINTENANCE, Price there 10; node says MAINTENANCE; asked on the node itself: serves (2049 for an object it does not have)
+  two epoch changes later: network map says ONLINE, Price there 11; node says ONLINE; asked on the node itself: serves (2049 for an object it does not have)
+  set-status online: exit=0 Network status update request successfully sent. 
+  3 s later: network map says ONLINE, Price there 11; node says ONLINE; asked on the node itself: serves (2049 for an object it does not have)
+16:06:16 e=57974 MP8 s08 restoring
+  end: network map says ONLINE, Price there 10; node says ONLINE; asked on the node itself: serves (2049 for an object it does not have)
+16:07:00 e=57977 MP8 s08 done: netmap ONLINE=6
